@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25 22:54 UTC",
+"updated": "2026-12-26 05:52 UTC",
 "countries": {
 "AE": [
 {
@@ -21,16 +21,16 @@
 "date": "2026-12-17"
 },
 {
+"title": "Japan deepens Middle East oil ties despite Iran war risks",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+"date": "2026-12-10"
+},
+{
 "title": "Oil Falls as Supply Recovery Outweighs Attacks",
 "source": "Rigzone",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTh2eGZENGVFSktoZ1ZmUFJfNUxtZUp4NllCdVZBbVNadlVQcnNZNXNTRTB1M2wwbXI5V0ZfZF84Vmx2YU55VEtGYXB5eGJoRWItaEd6V0toX3VLN3FvaF9EZWZQNzJON0lPdkRYWm5IWE95dmFwaVJpUkxybVRBRXFhOXppSFNHYjBfVmI2RWx2M05hbmIyTHl1YTljV29FQV9HMkgzd2Ffd1FE?oc=5",
 "date": "2026-12-07"
-},
-{
-"title": "UAE non-oil growth hits 32-month high in November, PMI shows",
-"source": "Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHR6MG5ob1dGdGhQbzNFLWtlOWZiS2lVVTAxM0szWi1oQkFsaGVLS0FuUjZSQ3JEQ09lc1MzYS1UWEhCNE9tclpoSXYycTVhaV9GYmdjdXhtQlNEeHVYWkxLb0QzaFhlenhCNVVJX1Z6NHNmMzFBZFplU0hJbzNZQl84U0FrN0h0?oc=5",
-"date": "2026-12-06"
 }
 ],
 "BH": [
@@ -99,12 +99,6 @@
 ],
 "IR": [
 {
-"title": "How is Iran exporting oil despite the US naval blockade?",
-"source": "Al Jazeera",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkdBOTA4UldqeUxpQUJYWDNpeFFld1pySlFIeTVTcUVhdF9HZWpVc0UwNTFxcThGZFFfc3hoMHp1YkFjeV9nODhTY3NRLV8tN3BTQUJpZE9NSkJwS0RPWjVYaGFOeXhQbkJ1UDNmcEZnR0Z5VDdDanVMdEdzTkpVSXlGNl91Rm9aVmFKTFp4MThRc2NmS3ZVdlk1ejZqd9IBowFBVV95cUxOVHBoOWdLNU11ODlQNW1Oc3lfZjFKOEd0c2dfQnBBdlVpbTY2aUFUai15Y0NEUkE4S3RBQ1U5Y3FrTXdpUC1KSW84VXpRLUtiUnBwbHBCTVM3V2hpanNUcVdjYllqUkkyblIzZ1NOUjRFd0tzYThpdGZpU0xVbEFJS2xfc0U1XzB4cU5Kc2Z4cDBhSV82dTlJVnVXTmpudmEzSlFN?oc=5",
-"date": "2026-12-25"
-},
-{
 "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
 "source": "CNBC",
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5",
@@ -117,15 +111,21 @@
 "date": "2026-12-23"
 },
 {
-"title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
-"source": "Crude Oil Prices Today | OilPrice.com",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5",
-"date": "2026-12-23"
+"title": "Who is Iran’s new oil minister, Hamid Bovard?",
+"source": "Al Jazeera",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1hMU1ROWm5YVXc5eGU0SVJSQUJiYV9FbS1JQnRWSHJYdnEwbE5iZE4wRVlLNzVFVVV6bXkzM283N2hrOE4yOXBwRVpKYlVzYU5CRWlIMl9LZ0dfLWRxQlhCUHh2TzBsUlZ0algxN3NxbWRlTF9jal9ROExNdzRySmMwNHhsRVpLN29OYtIBkgFBVV95cUxOX1FRWVlBcUEtbVlSSkNnVTF1QzNxMmpfcGlTYW1xcHhGRldMSThYRDJtRE05VW45dFhHU3ZDd3RUVHZwS3NHeEhJakpVbnl3dk5XZ1VKbjc1TDZlZElfSWZ6eGJ4aWZ0OWM3V1ZIenJ4Z3ZIdTVGNGJNcWF5UXF4VlBxeFpPQ1ZNZ2J6V3RmNldNUQ?oc=5",
+"date": "2026-12-20"
 },
 {
 "title": "Iran hits at least eight oil tankers in a day, sources say",
 "source": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+"date": "2026-12-17"
+},
+{
+"title": "Iran war impact on global oil markets",
+"source": "Oil & Gas Journal",
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1UVDNzMnV4NzBqQXJ4NUM4OTBKQlJSdnlOQjdGbXlSZkJSMDBvQkJITkgydndPR1ZPZTZPeEpmTjI?oc=5",
 "date": "2026-12-17"
 }
 ],
@@ -137,16 +137,16 @@
 "date": "2026-12-24"
 },
 {
+"title": "JPMorgan Among Banks Providing Financing for Kuwaiti Oil Pipeline Stake Deal",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHVEY09qbEhRM2J0V0xrM1RENjMtYVFFRzVKQkVUVGIxV2lYT2tuRXI1OHM0M2tYRnhiZ2E0cDRoWGxWdWVHV3J3Wl83RFdETF9uSlJMdE43dGl5X0Y3THFpWW1FZXExTmRJS19KWWs1UHk1bThRNXhlOU5TYWZIUnRKclpJSWYwTGlONEE5LXRVcklQT1k3SWE5SGRaV1UtTWtzSU1HaEZLVHc?oc=5",
+"date": "2026-12-23"
+},
+{
 "title": "Kuwait’s KPC Signs $16 Billion Lease and Leaseback Deal for Oil Pipeline Network",
 "source": "EnergyNow",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORmZJakVjbU9OajA4ZUFtdWEyd0wyaThzRW9RajJqSXBKYzVqUE5WZGtlcnd6ekdyR3dvTHdTQWNlZ25BZWkyVDMwd1A1UXF3cld5bFNQWHcyTzUyS1plZi0yOTNfMGZ3bHZMcGRXR3I0YW5jQVF1MXJGdVFqQzYzT0h2N3lXN2p6eWxwd0VLUDlIc0pxOTJpc0hLNFpObmlMcl9IbzdsaUtST1Fi?oc=5",
 "date": "2026-12-21"
-},
-{
-"title": "Petroleum - Major Producers, Refining, Crude Oil",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xdXdGbF9EMF85OEMxQmJrZlkzbUtNMUNKbGRnNklSeVNYR01OZWxNZ2ZYX25VcWFORWtKbmg2S3p4c1dWYzQ5NkY2MmdWQm1EWWFraXY1NklFb2ZfU3RwcTZEc29Tb2wtVG5wQWVUbDNXNW9BVW01NmFtTG91Nkk?oc=5",
-"date": "2026-12-20"
 },
 {
 "title": "Continued attacks weigh on Kuwait’s oil and gas sector",
@@ -207,12 +207,6 @@
 "date": "2026-12-22"
 },
 {
-"title": "Qatar - Politics, Economy, Society",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFYktPTGktNEdWYldvY3d4OWJvaGU5VzVMZVlndGdfVEgwVDk4U1draU5jcVNVRUxXdWVFX1RjTk9xOGF0X0hXREdmSEZVdW5Ca1JYaW1jYVpZdU5WR0JqQXJoOTJxTXJfNU83XzNn?oc=5",
-"date": "2026-12-22"
-},
-{
 "title": "Umm Sa‘īd | Qatar, Port, History, Facts, & Map",
 "source": "Britannica",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TZUF5MkI2V19fblBzYTQ2a0k2Zk5rY0lQUE1YTVpiZ3VCbjNtblFYMzkwWTVUd21GVXo5X0FEdVN3b3FCaVpmd04zQ3FPTWFyOWRB?oc=5",
@@ -222,6 +216,12 @@
 "title": "Qatar LNG recovery, strong European imports improve gas supply outlook",
 "source": "Oil & Gas Journal",
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdkhmQVNtNXlZVlctU3ZBcEwtRlpvOUN1M0k1QkZaLVRSMWFIVWpXMWZzamJabENzOHdkb0I3WWdCeE1TVWpENXlNZEcwMWdobXV4SEtRVkZEUi1PYjk2WTNiVVVfU3hBS3NjcGZyZTVERzRSay1OUGQ1ek9hXzBUVExfSktkczY3S2prXzRzWERxOGtXR05qbnVmSlRhaGYtdWJBcXBqak5uNm5aX2E3eGdJMVZ3WW1pSjhKdUxoTHVvQVFQRGRvUjI0TFJlWXYwLV80Uw?oc=5",
+"date": "2026-12-15"
+},
+{
+"title": "Qatar Warns War Will Force Gulf to Stop Energy Exports ‘Within Days’",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmcxdVVyNF9vQWpPMU04LWRaVzN6Z3ZxaU5uMlFLNHlURTdHdU5yYTlmeThlN2dDOGJPdWNkYWY4T0NZT2hNTU9nWW5WaldLdUxrU3Z5OEYycVZkOF83NUM3U1dmakxNczZjTkNFVl9QTWh1Q3JtVUhJR042d2ZhUXdYY2FHSjFubXJSMkhwUHVEQW1ORzI5RlN6ZjU3QQ?oc=5",
 "date": "2026-12-15"
 }
 ],
@@ -355,6 +355,12 @@
 ],
 "DZ": [
 {
+"title": "OPEC+ Agrees to Keep November Oil Output Targets Steady",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWIzaV9QMGF4MDZQT0pHT3FRbTRDN0pzNkVBTVI0eDhPQ00yRjNCTUxBS3B6MWFTU3BHcjdqUlpQYzBpbWN2QTJWUFB5VlFCUDU0Ulg2bEdMTkxzTzFjN1pyX3FnX0dUWHpJaWFyNEtxS1ZheTVTU2pzTVROX2tZeGROTU5qRmozYV8xVk5n?oc=5",
+"date": "2026-12-24"
+},
+{
 "title": "Algeria - Arabic, Berber, French",
 "source": "Britannica",
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2cDlHNGJUdVdUcVE3SkVzREl6V05HX2NoNFhrYndqUXZOdW5xOXdCZDEzWElXdlhfcHNvdkRfVThza3R1RkpXOU94clF6ZXN0MDYya2FWN2RBMWc5bHZB?oc=5",
@@ -364,12 +370,6 @@
 "title": "Spotlight Algeria, Niger Oil dispute between Niamey and Beijing puts Algiers in a corner",
 "source": "Africa Intelligence",
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUGVfR3RkTVNzaUtiMjZWQWQ4MGlUd2dNUlFQQVZnalR4XzBKUU1LcHdoZVR6NHluUWEwaWZFa3FMLTB4V01GZF9kZTFwOEJXeFJzLVY4cWZQT1ZNemg5Z3JvdmZFMTNiTDZ5QW1yOUpDRlhWMXlLN290c2NJTDA1Q0htdFUxdTB5T3BGVkdlNmNfVFVNMHFnbGNfNXpIcU5Fak5pY2M2Tld5QmE5QlA1bkJtb2lFMVc3SmVRd3ZxQUJaaEluVFVETmZKMGFyWklB?oc=5",
-"date": "2026-12-22"
-},
-{
-"title": "OPEC+ Agrees to Keep November Oil Output Targets Steady",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWIzaV9QMGF4MDZQT0pHT3FRbTRDN0pzNkVBTVI0eDhPQ00yRjNCTUxBS3B6MWFTU3BHcjdqUlpQYzBpbWN2QTJWUFB5VlFCUDU0Ulg2bEdMTkxzTzFjN1pyX3FnX0dUWHpJaWFyNEtxS1ZheTVTU2pzTVROX2tZeGROTU5qRmozYV8xVk5n?oc=5",
 "date": "2026-12-22"
 },
 {
@@ -387,12 +387,6 @@
 ],
 "EG": [
 {
-"title": "Venezuela’s Oil Production Growth Constrained by Aging Infrastructure",
-"source": "Egypt Oil & Gas",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOai1OT3l6SzBUaGNQTTlLSWhFYWVjblZONGtncWFzQ2lHMmVRTHBEQ2Z0MEpaelExUDMwNjQ1eVhHWl9ZVDBvdC1ueGJYWHphRTdGbmVMa1R1UEhLVTQ3cVA4WkxhcXBQcThvZUJTVVlFQURHWUM4aVM5T0NDT25ZWkl5UjZuV0V2YUpGX1hKYWxJTkRvZHZHcl8yVWFXalVC?oc=5",
-"date": "2026-12-22"
-},
-{
 "title": "US Expands Sanctions on Iran’s Petroleum and Petrochemical Trade",
 "source": "Egypt Oil & Gas",
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmpqQ0NNa2publ9oVmNfR0NMMUJURDJQVElSSXlpYVd4ZHdzVlpkUmNyWHNvUExnSUNzZTB4aldWNl83S25xNWJuVnJYc3k2bG9EYlZaTzhUa0ZJc2cwVUpIenE4RXQteDMyd2FRN053QVFGam1iWGZFOGF5aC14VmtzX0lzWE9PZE9nWG5pSDBVSE5YaVd3d3NB?oc=5",
@@ -403,6 +397,12 @@
 "source": "Egypt Oil & Gas",
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVhRYUZoR3BUT1FfVWN1MkFvcUxiQkJwZG44SDBHR0IwVDJ6Q0tBVzVlNEhhVWVyOGdvSGtfM2dfa1Y1ZnRpcUlPdUJiYVJzNmh1RUQ0cHJla3FWNkMzbGZNYUQtTTc0bUlsRG1teXFWQldJMmNVazQwSEQ0aURKWnlnckNWQV9QbXBDU09yQU8wS21HeFd6QVVzQ29CMFhwRzctbDFNVlhybnljQzdV?oc=5",
 "date": "2026-12-16"
+},
+{
+"title": "Ecopetrol, PDVSA Sign MoU to Assess Production Potential at 10 Venezuelan Oil Fields",
+"source": "Egypt Oil & Gas",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazUzUnhPYTZMQm9kVmZadkJzSV82dkFULU1ib0lmaXpQQ2NXU2MxZk9BNUdzbHQ1dTI0dEV0a184OXBSUUdtRHozNldvUDZ4U1ZlOVlka1FjMmRMbm5iQWRzUUZ2SS02YVdORFBTZHo0cFNoNXhtOTFrOE9LaXgtT2dlUVgwQktLMGpfLUlWWUNnYWJadkd4dHdmQVlCa284YTlwcHByZ0hxN2dlS0h6TzdJT0I?oc=5",
+"date": "2026-12-13"
 },
 {
 "title": "TAG Oil Provides Operational Update on T-200 Well in Egypt",
@@ -443,10 +443,10 @@
 "date": "2026-12-23"
 },
 {
-"title": "bp advances deepwater exploration deal in Gabon",
-"source": "TradeArabia",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWpZcFo5ZV9CejFkalhiTllQOHFvS1J2dGdINnpaN1U3blQ1WmZlN1JXSnNkU0RzZ2x0WXJUNFAwaHNDa0VOTzlKMk9CT2pNMmVjLWxkV3VnVGMtYWFqNk1xR25KTlFMVnROUjFiZHBMNnlQVXZJZ2VtWWZLeHlVd1NWNlBwMS03aUlUMHFIV3I?oc=5",
-"date": "2026-12-23"
+"title": "BP and Gabon sign Heads of Agreement for deepwater exploration offshore northern Gabon",
+"source": "BP global",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb3gtMm5EQjY0bkhGaFY5dkllY19JNmhMZE9JUnBUMjBqcnpJRzE3aTVtcDZJMHFZQVgySFZJbTJjeDJuQjZEOThSWm4zblVlUVFxTlV5NGIzb1BKZ2UtSno1U0JmMFBnNzFra0xPZnpuVmotb1c4NTA5UHpZVDEyWWJwbjVmeFBDYldEeHZBM3hTWlNmWVhORjZVVTdzMGF5TEJfUm9Ma0RLWE40SDRjUUxlSnVFY2tLdXd4S1JfSTdvUzR2Y0E5LUZLU250SDEtN2JCS1E5ZFZuZ2M?oc=5",
+"date": "2026-12-22"
 }
 ],
 "GM": [
@@ -463,7 +463,7 @@
 "date": "2026-12-24"
 },
 {
-"title": "Gambia (GMB) Exports, Imports, and Trade Partners",
+"title": "Gambia (GMB) Exports, Imports, and Trade Partners | The Observatory of Economic Complexity",
 "source": "The Observatory of Economic Complexity",
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HUW85REkwTVBRZWt3c09IS3lVQVZtT0xRUEkxS21kRXRKQi1INS1Mck10UHVUWDBDcEZLMnJCWVFmTGpXUEFqODJHS2RjSXphanc?oc=5",
 "date": "2026-12-23"
@@ -475,10 +475,10 @@
 "date": "2026-12-23"
 },
 {
-"title": "Should The Gambia Join the ECOWAS Single Currency?",
-"source": "Voice Gambia",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejJqS3VSYXFFUEFqSm9aVXB0aUFNZjhSNkZsOFRENE5KLTFqUUUxeTZPM3lUVlZPQ3VUekF2TVJRWmRqZllxeC10X2RKVGdsSjBMVU1LWXBwTWJkY2VZQ3NfSHhWd2VJb1Y5YnRuTlJxQmNGV3lfQVRLeXRuWVY4aU5oMUzSAYQBQVVfeXFMUHoyakt1UmFxRVBBakpvWlVwdGlBTWY4UjZGbDhURDROSi0xalFFMXk2TzN5VFZWT0N1VHpBdk1SUVpkamZZcXgtdF9kSlRnbEowTFVNS1lwcE1iZGNlWUNzX0h4VndlSW9WOWJ0bk5ScUJjRld5X0FUS3l0bllWOGlOaDFM?oc=5",
-"date": "2026-12-21"
+"title": "Dakar | Senegal, Map, History, & Facts",
+"source": "Britannica",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HYl90eW5BSDduX0U0aVRRUU10QVl1cWxSYnBmREdxdHh0T1ZxRW9TVDEwa3hmcllROC0tVkg3SDNJRl9IOUtib3VwcFYyNmM?oc=5",
+"date": "2026-12-14"
 }
 ],
 "GQ": [
@@ -547,6 +547,12 @@
 ],
 "MA": [
 {
+"title": "Morocco challenges European restrictions as olive oil imports push down prices in Spain",
+"source": "International Business Times",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ocXNFNEtzOUtPalBNN2hXUjhwZXVqRWZ3YzVlRUxmeE9OSDJiVDJtNmRWZ1A5QzJENkZMU3JQREZ3UHViOUV6ZE00ZEVDY09pU2VvZVdUT3A0V3hOZWdDaHBMTWU4elRRYXA0?oc=5",
+"date": "2026-12-26"
+},
+{
 "title": "What Shapes Climate Governance in the Middle East and North Africa?",
 "source": "Carnegie Endowment for International Peace",
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOW1jUHZBeDEwRkxsZDNKX2NYZkVoblF1bTRKdmxLMUk4VE5faEd5YVp3VnA1RzNlUEk1NTBNZ0VMQVVTT19IWmpuS3JFNEdjU2lwLWVoa05PS1dsUm8yQzhvUWtYeldvTG9CaVpFem84c190bXlucmw5ejRaNDc3Tm1LNmFIdHIzbXR1dUJ5RDFrQnFh?oc=5",
@@ -565,16 +571,10 @@
 "date": "2026-12-22"
 },
 {
-"title": "Olive Pomace Oil Prices & Trade in Morocco — Market Overview 2026",
+"title": "Microwave Popcorn Prices & Trade in Morocco — Market Overview 2026",
 "source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QTnpTczFYeWJiczB6VnVqRUhXSFBZdVl3RFVXcHdKb3pzYVNqRVB4NV9PZ0pHN0xmWFBlalNaNS1XUjJaSzV2OXN4QzRfN2VDYklHaXBLa0NYS19ZSkFsUTVqWmVmTzR0MVE?oc=5",
-"date": "2026-12-19"
-},
-{
-"title": "Australian Oil Company Identifies Oil, Gas Potential in Eastern Morocco’s Missour",
-"source": "Morocco World News",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSDVxYmtTNC1XUnhKUFBEMFBpaUNXYXhpRzJBRkUzVndLNm4tSDBXQ2ZROWZGUnl0TEExYUlGWV9Yc0hidFRCbnBtWlJ6QmcyYmFmbmZCZ2JLV0x5U085T3l6ZHpQUXp4QWQwMTNGQVF5bUZhb3JqTHo0NXkxZENqbkFfU2NhQVJWVmZyUFM0LTVmS2NwWHJRS2JnbXctZTl1MzlvRTE2cm9RdWg0UzhIQWJMN215Um5ZQlNfSUxEakZkMTBTRXk0?oc=5",
-"date": "2026-12-11"
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yNXdSX3J2TUFrZ3M0dVAyeVI2NTV4VW1ZZmtWTGk5Ym5nOG85elVNN3JCNUxQd0NfUW9GMDNBYkRwZWRKNDJCYjBENXh3TjMycUltZUN6ZTJpNUVLSndiZ1h0UlUteHJPdHM0?oc=5",
+"date": "2026-12-22"
 }
 ],
 "MU": [
@@ -585,15 +585,15 @@
 "date": "2026-12-22"
 },
 {
-"title": "Sharp fall in marine ingredients output",
-"source": "IntraFish",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcEJfZENSUk00ZS1rYVVUWExWd3BHVmtBeGpJSFNQNTRUcnNtMDM1c2haSDRndklhbFNmMXNncVFpWV9mcUo2YXp2RGRrUmhhazlqSkExTWhaZGpnYW1Qd2RZNjhTYjRFVGUwcWZDMGc3M2xzWGpPQTNiaHpqUjFzTnM3bmlNVkRyNUE?oc=5",
-"date": "2026-12-15"
-},
-{
 "title": "Global fishmeal production remained below average in October",
 "source": "Fishfarming expert",
 "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjUyd1ZReFN4RG50YU9vSXJOdE9ZeEU3TXFQblltYlMtTGN4b1JIbWxaZDNHQ2NoYmJhV0FrZ3UxNnZEXzc3VWk5NXM3NGpsb0s0LVl0aUo2dGV6Y0hOQWxHMzAwUEFmSGlrSGNORGY4MW1CamJNRWx1YzNFcEMybldkNG1CbnA4OW1vZHZqV0U5NDVReXhmYVBWelRCdGwyNEIzYzhXQ2FsN3lWc09vVld3WGxQQ2NnazduTU0xTERYVGxZYXlxN09GLWlCUHlZMnR6QlM2SEllUVVyTGpRWXJ5VUUydUR2SW5KZWoxN0hIZw?oc=5",
+"date": "2026-12-15"
+},
+{
+"title": "Sharp fall in marine ingredients output",
+"source": "IntraFish",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcEJfZENSUk00ZS1rYVVUWExWd3BHVmtBeGpJSFNQNTRUcnNtMDM1c2haSDRndklhbFNmMXNncVFpWV9mcUo2YXp2RGRrUmhhazlqSkExTWhaZGpnYW1Qd2RZNjhTYjRFVGUwcWZDMGc3M2xzWGpPQTNiaHpqUjFzTnM3bmlNVkRyNUE?oc=5",
 "date": "2026-12-15"
 },
 {
@@ -763,10 +763,10 @@
 "date": "2026-12-22"
 },
 {
-"title": "Tunisia - Oil, Phosphates, Tourism",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTeFViUF91VHUtSEZxUW50WjJmMUFGbDBqMXdaNG9UU3U0cWRIQ0M4NEFBUFpFY1U1b3cxVGlrV2ttZXJFZHV5aVJQM0F1NTI2c0lXdDdZcVpidEc4VTJuLThVMWF6VktTbVFvbQ?oc=5",
-"date": "2026-12-21"
+"title": "Tunisia and Spain intensify competition in the US olive oil market",
+"source": "УкрАгроКонсалт",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObks5czNKSmRUdHJLaVlHQ0EzX3hpOEtKN0daaWlyWXFfeFliZE9hc3pGdkU3SkxmUGdZeVhkMXF4MngzVDFHaTdQanl4T09CakNRSGRhOEtwVUozeEtadlVoUlVZV1BDYmNnRlFVeUVVOEVKUFZOWHhGRmFMN0hQcnFaUlJoTGctQU14NjMyM1pGYkpMMWQ1LUNfTmwtRmktYVI2eQ?oc=5",
+"date": "2026-12-22"
 }
 ],
 "ZA": [
@@ -789,16 +789,16 @@
 "date": "2026-12-21"
 },
 {
-"title": "'Creating Wealth With Value Addition Within Countries': Dangote's Top Execs On Refining Africa's Oil Story",
-"source": "Forbes Africa",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV09oYzBMV2I2bEQ1ZVUzUUhZQmx6VzFwNUpmalZIT1pKYWhWNDNDaDVFWkNCSGdaX3JMdGIwRFZiRW9wUHNUanltNHI4Sm9xWkdMdFo2cWprNDJudFJDRTk3VFdqVW1sNGZubnk2MF9TQnBHcnZHMU45bGUxdHlkcDVWb09HTTM3RzNVQm5oM3VxVEJJSElRMUhMVVBzOWN0eFdacGVPSHp5Zlc0NURrYVFtZWtwYW5aeXAzeUNNVVU3eHY1WVBsTmhqald0LVRnV2tralZvVV9qLXhIeHRRazcxTG9zQ3p0UEtV?oc=5",
-"date": "2026-12-19"
-},
-{
 "title": "South African rand under pressure as oil gains, year-end caution looms",
 "source": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFZJVHo2c2JhMzQyc2hCT3J6cVlaYzh3Q21fQTNEODY5VjdjMy1pTTBzeEhyWWlkdzd6dmhCdFdZQ0pQWnVIelJJTy0tS0Z5WVZBMXFJRVg0MjRNSmxvdUtZRmRFZFRVZ05pQnRsT1NDZVJ4ckIxMUhYcTB2SW44dG84ZTl0MVBxSmc3RDlRVEQ4RmJvUjVVMUh0NlpoTU4wQm5EZjFzM2twaDZpMEs3ZHFXejJlUQ?oc=5",
 "date": "2026-12-17"
+},
+{
+"title": "South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations",
+"source": "Crude Oil Prices Today | OilPrice.com",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlc4dlRTWGZ0bVlZR0pCNF9oZXlYWjItb3BzMXJHc05JSjhFS1N0R21wc1FjWjBlelpGWnVtVmhzV19pY1hoeXBKZzV3V3g3VWtvYmltWlktR254dGhfLWtqM0FSZGFzZGQzX2E5Vi0taS1WMjhSMWtfa2M5WFpYdU5QdUd5ZzBtb05vUl9ud1dqTmVmeDRkZHJ3VlZYY2tGNXU1WG1KYzZLdTJIbVdoNDlNVkI2VWJDbVpR0gHAAUFVX3lxTE1oS1lGcEtVM0xGNVdvZ2wxYmR1RUlicUttMHRWdE1PZTdyVkdSQXlYWmprckVHV1VqNTVuQkNyX2VUd0lmTmc5ZHBhX015ZjA1OVpLa3pRVnFrcE9aMXNiSFQ5S1ltdjZham1wcHN1cWdXX2k0bTBEcGtOWlRjRXNvSjJDVHhDdTcyazRfQjFqTWNyTUxUeUV6QTZDM01mQ3Z1a2VrTjVsRkRzdHV3cWhWQUw1dkhicUpvdzRjSi00WQ?oc=5",
+"date": "2026-12-11"
 }
 ],
 "AM": [
@@ -835,12 +835,6 @@
 ],
 "AZ": [
 {
-"title": "Azerbaijan ranks fifth among Georgia’s oil suppliers",
-"source": "TodayPress.tv",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdDB1RG9TYW1MZldBYmJJbVNNRHFHd0NzdWZRMXBjeUN6QTdWUUhZTmczX2ZnVm5TbE9xYjF1a2MtaDVuaUZycmVjYmdUMktzTkg1Y1NtVFd5R0hhMjFuSmdnRFZaUTFRRGFTVkdHY0FUc1FwU2JMM2lITmhzT1o4WG1FQmdHdDhVQ1BLVG5Xd2NoVnprZEhHaDVKZlk?oc=5",
-"date": "2026-12-25"
-},
-{
 "title": "Azerbaijan’s Azeri Light Oil Price Rises to Nearly $100 per Barrel",
 "source": "Caspian Post",
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2J2bzdWdTFiZ2NtbXV0Mlc5VjcySGZZNGQxcG9XWUt1Zy0xdVp6R21BcVFkbWg2RU1NWGlBZ2x3X2duVTV0dUNWUWtFM25PeFJxR3hmRm56aU94cUhpcVJUV2dtZXNvTkRXV0ZLQ2tWOFluckt0WGkxWEZKcDVmN3Z2NFBsdnhKUDJ2aGNOMm9PT0tXVGJWUjBzQUpIVFE1amc?oc=5",
@@ -863,6 +857,12 @@
 "source": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0tTc1JTbmtIUEM5Qm1VNlM0MWI0clRqRTRWQWY1NHMwc0w2NHQwNWxhLXJfU3huS2xLeFBOYWRVcmMzSURabzNEcVRjSnlvalpma3BmMEVCRHJ5dzRrRHdyVFJXZlQzWlI1Mi11aGhoLWl0bmZ0NExwNVFKeGlUdTJnc0I4VmtvV00ycUI1OXJKMFRka3dwUzVZbFNEejRHQTFiaDRTOUFuSWJKekhwREdHVmtPWjVPcHAxdGE4TkI2S0FobENmUGZ3UjdjalpqVS1CMmxydjdPMnhhSF9uUmR3?oc=5",
 "date": "2026-12-16"
+},
+{
+"title": "SOCAR Buys Into American Shale Gas With Comstock And BP Deals",
+"source": "Forbes",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS0psRWxDcW9uUVZQVmFoWk5KNk9LWEk2MHpDMFg5ZHUxRHhvNTBZOUZjYl9EeTN4b0hqYnJaVGM5eFVnNWJjVGc4T0JWS0oyOHRoS3ZVd2pYWjY4YjdwMU5GSGQ0dXJQUDgydmJBdnEyZkpnUk5GR0Ywd3J3d0ZOQkhiZldTYnUzNmtiWjZySTlvN3JMMUI1aWRRUjhLZXpLTkhhOE4tZzVDMy15UTJMTDRQc05pNEU?oc=5",
+"date": "2026-12-15"
 }
 ],
 "BY": [
@@ -905,6 +905,12 @@
 "date": "2026-12-25"
 },
 {
+"title": "Heating Oil and Propane Update",
+"source": "U.S. Energy Information Administration (EIA) (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IcW5DdHZtc0lsbFFPT0laS3plOU8wdjAxQUNYMXJCOEVMd1B3YS1hNkN5Wi1FTkZuN2RGVWt3Uno0UnNfeE1JbE9SRnpNOHpGQjVWT2JaZVFUc09Y?oc=5",
+"date": "2026-12-23"
+},
+{
 "title": "Georgia gas prices: $3.12 a gallon on 21 Dec 2026 (Lower Atlantic average, EIA), gas tax 34.1 cents",
 "source": "globaloilshock.com",
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUlc4b1hhV1c3YjRtZThBMGlkek5RQW96Z3F1MnVncG1wWEVqZllnZmhRSEVQekdtRXRqRTlmMmVZNFMzNTRUbm91T2JuR3ppTkpSR0lCNmZObXdYUEw4b2lUdnliRThIcEZ4Z1pMeXBaWWxCSjYzTjVVOUNndw?oc=5",
@@ -914,12 +920,6 @@
 "title": "The City Slicker Side of Georgia O’Keeffe",
 "source": "Hyperallergic",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40TFBpWVhlTGNMX1NRYUN3aW1WT0NRZGxxV1BmX1JjdzIyMDhjeDdnbUpDTjJQZzRqSEZDZU9DT2g0SmRkNEVoaTluOGdXQ3RkS1BkUDB4aEluaTNvaHh4eDVMTzBzTWdTc29kNjFsby1kUU9Mb3c?oc=5",
-"date": "2026-12-22"
-},
-{
-"title": "Oil holds steady as Middle East risks offset rising supply",
-"source": "Macon Telegraph",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDOVI4bUVQaHdvNnBNak5sY0hBNURDa2tVZ203MldXWnNrY21LYWxpeEdIQXFJYVdNTXZxNElvRzFNeHZxLVdSZzNwWVpXMjFfS2VCMTZSVmdpTjRhZldYNzhKWUduenY0NTU5NExiWkY5c0FmRURqMWpB?oc=5",
 "date": "2026-12-22"
 },
 {
@@ -955,10 +955,10 @@
 "date": "2026-12-18"
 },
 {
-"title": "Kazakhstan’s Oil Output Plummets After Drone Attacks Forced Exporting Terminal Closure, Sources Say",
-"source": "EnergyNow",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQakFPOUtfaF81NGhOLVpiV0JKMDJ4ZFRYWEc5b2FQY2lqZGxtcXMzdkRWZEJoX2xIN2pnZXMxQ1paYWd6ZEtKOG5id1VGclZBaDBDSEdpWGh4dC1vaDdCcjluZEx3MjFKc21vaW5mTFg4N3JsTFVoYl8xMlliX2IxYWduVElEMkxQR05neHFmRmRkSUxRbkVKQWpNRHJST2l2alg0QVdaWUoxU1ZaU2x1Z29WUmNtYzhnampRNkg3aW91ZmI5SlE?oc=5",
-"date": "2026-12-17"
+"title": "Kazakhstan Joins The G20 As Central Asia's Energy Power Goes Global",
+"source": "Forbes",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFfX0JEaGNIa3VYZG5SS1NJVXdsWHZIRDhaMXZtMEExLUJNdE9QNHh1OWdKX0VxVVIxRDFRTjV1eTd0Rk5nUFc5dXdPbmlaZHRLTmZGNXIzampzNXRQV0NTOUU3Ty1EWHFFdThnNkNjMFZXX01mTUtXWmlRTkVWXy1rVS1uWmRFVkgyTnpTeExfeGVyTG5ZRXByREZ1N3NJWkJ5LWVpRzJGVnotRzl3NDktUVZici1Ta2NNZ2Jn?oc=5",
+"date": "2026-12-14"
 }
 ],
 "MD": [
@@ -995,12 +995,6 @@
 ],
 "RU": [
 {
-"title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg",
-"source": "ABC News - Breaking News, Latest News and Videos",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5",
-"date": "2026-12-25"
-},
-{
 "title": "Russia's oil and gas revenue seen at six-year low despite price surge",
 "source": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5",
@@ -1010,6 +1004,12 @@
 "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge",
 "source": "Crude Oil Prices Today | OilPrice.com",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUNfNUo0NzdZb1JLNlBTTnR5WXRibkRLNTJPc0xBZDdaWFdQaldXWXRmTXFfXzZOZXVpNDI3dnUzdjlpcG5LdWQyTURWcDIybE5rd01TQUktRVpsNFF3bXFpVkZBcjgzMjlwZFJLY1JyeTVZcGo5cS1pVGdFaEdJTWQxNWJBcnU0LVlyZFQ2XzFsQzQ0QjlQRC1EN1hLRjBsell5d0QzLUdoalRXemF3TzJCcjg4XzhhdmfSAb8BQVVfeXFMTldfV0NiUmxPU1BlYTBNZFV6aWxWYkhkS0czY1NvMlJFUDd2MDdYSmR5NUhaZUQ4VDNBSVB2eDFZbjhLbUxXaUo4SnlXNWJheUQzMVZCMGpzY3hmRzdVbGgwQUFJMGVSaEE4TXI0czdEMm1nNEdWREdHRVRfZC1MUlNoQnViNFZCcjVzX05saFJZMDg0S1Jqa0lGTFJLNS1CLTEtdzFTN3NNWWlVT3NIaVZnTWVjY1N3cFVjdjNuUjQ?oc=5",
+"date": "2026-12-23"
+},
+{
+"title": "Price surge can't save Russia's oil and gas revenue from hitting six-year low",
+"source": "Baird Maritime",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMHl5MzhZUkVfYXUwYUhoeWJkbS1ncEU2bmJTSGJMZlZXVkFKWGdYNVFBMWxJSGJrOE1YTFhTRkJYLXpRUzhFSDJOd28xRVBLWVRjaWRHOWNpVXJid1pfdTI1SERCeVY3QXVNQjh1R2UzMXB2WnVxWUJUUmtZWlo3MEp1YlZabnU2NmtXZXRZY3AtVmtVOVg5RDFkazBESGVFREx6SnhzT09pcVlQQWRYWjZGMEdzRFVaeTVpdkMxc9IBzAFBVV95cUxOZ1NQY0Fpb3hjTHkxd20xUmc5X2hrVXEyMGl6LTB0UEh3NG9ENzViUTdOdk1sWlJMT0w5SEEyMGdSNXhEQXIwLWJBZFpVSlU3NFdha2haQlIwSldpSHVyVElMRldhUXViTzF3NDB3RFA3emV2NEpJLVRNbUc4VnZwZjhaWmY3TGl6ZUNUSnpUZExsN2xQdDE0RzVXUGhUeURUMHdyWjFaT0NfTUFvSzlUUDl4U2w1bXRSb3BVblBLVXRWcUlzbFpOR2h6aXQ?oc=5",
 "date": "2026-12-23"
 },
 {
@@ -1026,12 +1026,6 @@
 }
 ],
 "TJ": [
-{
-"title": "China Makes New Inroads Into Central Asia's Energy and Mining Sectors",
-"source": "Crude Oil Prices Today | OilPrice.com",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc09vVEdHLVBhNzF6WDB2MW8tX3RYT0RIQlgzNlE1emJONlVzc0RiQUVIMHRDc2xNLTN4RmJ2dlFQQk9Lak93dlNjcnVuekkzcmlwcEN0SzMtX2tpbzlVYVdZdWxEbXFEb3B4bDdrbVJBNkIyeXNETGRsQ1VJbWdDTnVQNXl1LUZOVm5keFlwUUc5VFZXZnctWE55b1F1c1FsU1RLRWFZd0h2eEFfcjZsdU9FMHFaWmPSAbwBQVVfeXFMTXluVWVSRmJxNTRfWEthb3FnLVBmN0pnNGRKRHR3bzdPa0gwazB2OXVWaVpxZlFUTU5SOVR1STBoZGNVVnB5aWhZeHRhTDgzeXlscEJQQUVxMHpjQ1B5ZHN4M2xzZEdiZWd2clp5S2xfWjYxYXl6TUQ1V1M1VU5HakNDbzQ1Rl9oVUhoNk5PQTZvZ1kxTTRVN2RLWlljcFJBdjVNY1JCSllWdTBsMEc5N2tWZlNKSUpxbDRsZHo?oc=5",
-"date": "2026-12-23"
-},
 {
 "title": "FINRAN Group Opens a US$100 Million Gateway for Global Capital into Tajikistan's Minerals, Data Centres and Hydropower",
 "source": "Yahoo Finance",
@@ -1055,15 +1049,15 @@
 "source": "Eurasianet",
 "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5M2k2RDJocmZKS0dRN0JXSDg2c3p4a21vVjFrdEdsd1FYWUR1TDFtcll1dmxXRG8zdEZRR1FZMTlySFZkblhrYl9HenlyWDZZdW16b0kxR0NwWmJIUi1sQ1ZqZkN5YzA1T0Jz?oc=5",
 "date": "2026-12-18"
+},
+{
+"title": "Tajikistan Turns to Chinese Electric Cars as Fuel Costs Surge",
+"source": "The China-Global South Project",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wZWxfd1Q0QmhEajh3UFBOUnkyM1FIWWQ5cng2R2lJaVJhRlVXaDFoZkRkZldnWWdsa2FCdzdGdm9rX2pVbzRIeE9lNEZ6Vjg5eDU4QllrcFpleHRMdnRxSjhlVzhaWnNPT1V2Nkln?oc=5",
+"date": "2026-12-16"
 }
 ],
 "UA": [
-{
-"title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg",
-"source": "ABC News - Breaking News, Latest News and Videos",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5",
-"date": "2026-12-25"
-},
 {
 "title": "Ukraine’s Long-Range Strategy: Pain Plus More Pain",
 "source": "Center for European Policy Analysis (CEPA)",
@@ -1087,6 +1081,12 @@
 "source": "The Kyiv Independent",
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUdtLTdiRkt4eDBvczZweXp1QzFNR1cyQmdMcEpUSWFTWDk5SDNvSzlTVU9SVzdsNnN0dzJXS3hBNHQyMjdfVXJLdVQtZEtOM1Bxc1NaOVp3NGN6T2RET2lWSW5WY0tMT3dDdEIwLWxFTy1hd1ZwcTFaM2ZVczVIdFFUbzRYODZhR2c?oc=5",
 "date": "2026-12-18"
+},
+{
+"title": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says",
+"source": "The Kyiv Independent",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2E2SmEza054RmJtWVRwZDRCcDg0T3I0TW5tMlM4aWloM3JWb1doSjJjLTZpcWp6V21PbmsxTkdFQmwxUElKLU4zb3RYbmtGb0FIWm1xdVJzU1dOQWNSd01NNHh1Y1NMbmo2bkN6cUZmUXRZMG9zX0tsWWl6MU44Y2I5b0podkpYdkRRd1NFMmxLbXNQcmxFdFNsM1JpcXFfUDNwanlSM0VnWkljUGs3RUw4Q1NEanR3SFd3NTZRTmxHdw?oc=5",
+"date": "2026-12-15"
 }
 ],
 "AL": [
@@ -1103,6 +1103,12 @@
 "date": "2026-12-23"
 },
 {
+"title": "Albania to introduce new VAT rates from January 2027",
+"source": "RTSH",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY3pLUWNWdFNDaFQwOW04bDJ0ZFJEWUtPd05GdHVIdUlmOVVRVlJJTDJON1p1Ull0blhXR1RZVGJmVkZ3dGZaUVoxUm1MWGJfYjZ0b19oZzR1XzhYTFo2aTRLd1UtcnpKR0FnVXdPdk9Ld21VVV9LNndKTEJ0eE5sSkJB?oc=5",
+"date": "2026-12-23"
+},
+{
 "title": "Nena Farm, the journey to a \"Made in Albania\" stamp",
 "source": "EEAS",
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa0pobVdfVkV0Y3Y2blQ4OUpyNk1sRE5PWU5KNEJZUWtVRGxjZFNVQVdNYjRqcUdsTllFSVJhWTNYNUZuX2pqNDNNRzJNQjgweUVIZzFrSHk2RVpidE1LbTZvNGcxR1hfT1pBSG8yc0hhUlJWUTVVRHVOYU1kbUZuV1A1M0FYT1U0N1EzTmdSRQ?oc=5",
@@ -1113,12 +1119,6 @@
 "source": "Tridge",
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ad0FBYURhV3A4SFF0TVpDTHByTTRSMG11RmxPWDhEVXNNT3BMb2E0dUg2OFJlUjZLZmY0TEZ2WmV5Q3pRWnJMLTFzMDJ0WE53Q0RidUZETERtd004R19z?oc=5",
 "date": "2026-12-22"
-},
-{
-"title": "Drone attack hits two oil tankers in Iraq",
-"source": "Nacionale",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXRHdlVlbGdQWjZkOGRvS1pVZ3Zud0Y1UVd3RGpBaTBWZkhVZHRGaVRHSU1TQUVKcnZhTnV0RkNnZTZtRGpqcTN0dUV1UWJOYjhLaUJzbXVfLU9JOHMtMExJckU2clB0RC15d0EtMXlkRXN6OF9rVHh5MW5DMDB2bEhLU1ZWQQ?oc=5",
-"date": "2026-12-20"
 }
 ],
 "AT": [
@@ -1243,9 +1243,9 @@
 "date": "2026-12-23"
 },
 {
-"title": "Switzerland Buys 32 Skyranger Guns to Shield Power Plants, Airfields From Drones",
-"source": "The Defense Post",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QbmpLa1Itd0lSSFduOWd1N05lVExQWkRhYVpLYkpadDV6OTVTR3VaTEp5WUxFQkJRdGtqeTJDVUNsNkxPNmZXaGwxZUJubkpmblh1RzlfOTJ3RC10aVYtUlR0VXYtaWRiNU93U2s3U1ZNeHQyR0VPTS1EX195NDg?oc=5",
+"title": "Explainer: Where does Switzerland’s gas really come from?",
+"source": "SWI swissinfo.ch",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUVrVnlXejhJSldDbHdPWEQ2SXBtcngxdFZvbkQzdElEWXUtSWxteDNiS0N2SlY5T2RaZ0xZUjVWRmxMTzRJX09iemE1enVPcEt6LU4yRndsVGJrMHpSYjVvVm9OZ0JJTUFZQk83UjNTOVFZOGRyTjE5b1loVHFqY1d4aUItcjhFaDRZTEdXaWphaHRMcmp5eVQ3Ym5Rd19lUTI4NnhXMi1SZw?oc=5",
 "date": "2026-12-23"
 }
 ],
@@ -1301,15 +1301,15 @@
 "date": "2026-12-23"
 },
 {
-"title": "CHINA RISING: Beijing’s insatiable appetite transforms Central Asian oil and gas flows",
-"source": "IntelliNews",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLXZlelZXR3VnSXZ5QVhkRVhaaDZPZ2MxdXczdS1RME51WVNRaEVMME13MTRvSVBDZkhOT01DWVhaVGlMSVhwVUFGaGdfOVI0WGlyYmxtYjBmbTA5NzhPaHo5ZUZfOWtYa19ZY0ZhUG01RnZiRS1sa3FZbjBvWDdSQ1ZzSlA2bEVJbUZ1cThnSENGS0p5QUdqd0MzZEZDejBpWmZrRG5QR1QzZ2RldUNXa0cydFpZSktmY2t5bQ?oc=5",
-"date": "2026-12-22"
+"title": "Iraq to Send Delegation to Iran Over Drone Attacks on Its Oil Tankers",
+"source": "The Defense Post",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JRTROMEFXSnJmOWQyTkZGQngwQ0lvbS1tVTI1aFRDTWxGVTg2dUYwQ0FjLVYxbFBpbDM3aFBzV3FVOS12N0ZRYmhyWG1zZDZaRkJhQ3NHVFJFYVBSRGhHNi0wT01ncUVSd1kwWTh4SFI?oc=5",
+"date": "2026-12-23"
 },
 {
-"title": "EU to cut tariffs on Venezuela’s non-oil exports as trade doubles",
-"source": "IntelliNews",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlpRM1Z1NnM4VVplNlNOYnZETkpQRlpBTGNxak9HcHMtV1BlS3ZMbXVWZHBsLTJMTHFKTklvWkY2V0syam9vLTNnSVJTZlU2cjlKOF9PTmtRZzlQdG5wdkdZc2NjeHZmQUhwREZpN2lYUHlzMEMwOVpNcVFYemEzeU9uTENJOTBqTVpBaS1WY0dwSE5acHNNVQ?oc=5",
+"title": "Mustard Seed Prices & Trade in Czechia — Market Overview 2026",
+"source": "Tridge",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41UWFKU1pOd1drMVVIbW5ULWRXT0ZubFFURmdHV3NwV044bG9HOFg5Vm5UQ251dnc2R0FpcUlUc0UyLXIwcEQzbkFybDlYT3ZSN3hqODYybDdIN2Fha3pQQ0JOb0E?oc=5",
 "date": "2026-12-22"
 }
 ],
@@ -1318,13 +1318,13 @@
 "title": "TEMPORARY DEAL – US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejE2ckRVdEhMTlM1dExrQlhHTjIwdk11M24waFF4VV9oSTNxRVBFMGNwYW9fTVhLcXVsd21VaUR0QVFackNpWVluc1I0MWZSdmZpTWpTM0JWTFNSZVh0d3pZYTNRMWRGeEQ4amlsM29kb01KZC01WHJnYW0waTlPbHZ3TDdnV21od0k5QVB0Q1hWSGZvbXc1YUtlNl8xZXJQandFS2otQ3dzMDdsUzRvTGZ3MzJVYUxwRFE?oc=5",
-"date": "2026-12-24"
+"date": "2026-12-25"
 },
 {
 "title": "“I’M NOT JOKING” – Putin Urges Germany to Make Decision on Buying Russian Gas Again via Nord Stream",
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzJ2cWV2ZzlqTnAwWUtrVnFfcHV0YnNUeHU3Uy1VWVB5ejYwdGViSmltTkc4NWNVZ3Zqc2FzVkZKSFJ0MWpTVnpfZE8yNS16NGVfdEk2ZUFqZGNTMW9xbnRsRWZvTTk4c3ptUnlDcDhodlZuWmJzdUNZaWNrcUJPUW1LQnc4UHNLbGljdEl3eExEelpSc09DWWVoYlUwMkszTEt6aGR4U0dkVThjVmZzemhWanF2aHN0aS1DNXFlSV9vbjg?oc=5",
-"date": "2026-12-24"
+"date": "2026-12-25"
 },
 {
 "title": "EPH to acquire German oil and gas producer Neptune Energy",
@@ -1333,16 +1333,16 @@
 "date": "2026-12-22"
 },
 {
+"title": "EPH buys Germany's third-largest oil and gas producer Neptune Energy",
+"source": "Dealroom",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR09fSDdVcDdQSmVlSzc4ZHBFUklVRDVmMjZEdGVZNGs1Z05aaTFKdFFIZTBpaG5HQXRjZUZEbGdVOUx2ZlVudkZ6Ymw4T1B5S0s5QThxS1BWUGlCbDE3THN5dTFfZTQwX2Y5LThhSHlqVkRBc1BCTm14d2oxM2F6YXVUcGtpM21kUi1keW1MMkFPV2tjdVJWajh6U0g0MElxSHl4MA?oc=5",
+"date": "2026-12-21"
+},
+{
 "title": "EPH To Acquire Neptune Energy, Germany's Third-Largest Oil And Gas Producer",
 "source": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm92bE5QSWtWM1BkcS0xNm04SV9xZlZfR2lIUWJzZ3lMN2VEVWhBZXQzWjZKTEo0MWdKcVJzMi04cmpHamRTQ01yRjRZNlRZVzdEblVFY1lSZzdIT1FIZFQtU3RCcEtraEhybzJpTnoteEltS1VlWTIwMHhITS0zbjB5aHFPUXVieExreEN0ajMwNXNsTXhrRHphc1U0RGlRLWFpYWh4bHBVYUhyb3BsMXdyQTdNQ2NPb3h0eGJBZVZxT1otaHNsS1BzdWJaMlNZN2tmZ3ZQendfV3E5?oc=5",
 "date": "2026-12-21"
-},
-{
-"title": "Germany May Need 50 New Power Plants to Keep the Lights On",
-"source": "Crude Oil Prices Today | OilPrice.com",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFuVWhUbjc5ZG91RldwSHJEUVRVVFB3S3ZBZFVBRllEOUNESF80NjZQdlhjLWV3eG1kWEV6bmlsdWs2bjEwdXZ2UkpwSUQ2bDc5dnNocjFVQWF6U2ZOUV9hZFBiaERBeWhZaDNyMmRiNUxoNFZVOHpWRXZCdWxvcDlfRGhnWk5XZnM4VFU0Smt2Uk03U1hqM05nNE5IVzIxQlUwcjRRZ283QdIBrwFBVV95cUxNTlZsLUtsTWFPOC1WTnN2VG9IQ1ZTeWdFQ1FZYy1jUW8tdmVWbGpkcndaVkpvaEVMU09MVUJxMXNKMjExM05rOTUxQVNGLWMxb1NKTzVZMTZfcE44UUF0bG5hcVhrOUp0cTJ5Y1d4NXU1SlkxOFpZVHg0RE5JQnpRcmdhMjFHZFdVUlcxRFNNYjJIUHJTX1pqNk1vejJxM2NZWlZ2WnpMb1J3WC14bG9j?oc=5",
-"date": "2026-12-20"
 }
 ],
 "DK": [
@@ -1359,15 +1359,15 @@
 "date": "2026-12-16"
 },
 {
-"title": "Sharp fall in marine ingredients output",
-"source": "IntraFish",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcEJfZENSUk00ZS1rYVVUWExWd3BHVmtBeGpJSFNQNTRUcnNtMDM1c2haSDRndklhbFNmMXNncVFpWV9mcUo2YXp2RGRrUmhhazlqSkExTWhaZGpnYW1Qd2RZNjhTYjRFVGUwcWZDMGc3M2xzWGpPQTNiaHpqUjFzTnM3bmlNVkRyNUE?oc=5",
-"date": "2026-12-15"
-},
-{
 "title": "Global fishmeal production remained below average in October",
 "source": "Fishfarming expert",
 "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjUyd1ZReFN4RG50YU9vSXJOdE9ZeEU3TXFQblltYlMtTGN4b1JIbWxaZDNHQ2NoYmJhV0FrZ3UxNnZEXzc3VWk5NXM3NGpsb0s0LVl0aUo2dGV6Y0hOQWxHMzAwUEFmSGlrSGNORGY4MW1CamJNRWx1YzNFcEMybldkNG1CbnA4OW1vZHZqV0U5NDVReXhmYVBWelRCdGwyNEIzYzhXQ2FsN3lWc09vVld3WGxQQ2NnazduTU0xTERYVGxZYXlxN09GLWlCUHlZMnR6QlM2SEllUVVyTGpRWXJ5VUUydUR2SW5KZWoxN0hIZw?oc=5",
+"date": "2026-12-15"
+},
+{
+"title": "Sharp fall in marine ingredients output",
+"source": "IntraFish",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcEJfZENSUk00ZS1rYVVUWExWd3BHVmtBeGpJSFNQNTRUcnNtMDM1c2haSDRndklhbFNmMXNncVFpWV9mcUo2YXp2RGRrUmhhazlqSkExTWhaZGpnYW1Qd2RZNjhTYjRFVGUwcWZDMGc3M2xzWGpPQTNiaHpqUjFzTnM3bmlNVkRyNUE?oc=5",
 "date": "2026-12-15"
 },
 {
@@ -1383,6 +1383,12 @@
 "source": "The Times of India",
 "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPYlFQTDhCV1NxcGNoeEtLMVBLOWItTFhPSFZwUTV2RlcwUUtYRTlCZmY5amVaZHluS0ZyMXR4em9KeTcxRm9PZTQ3SEppclRfd0VhaXZsTXJjS1hIZnU0OThmel93LUZscU8wX2Jmbnc2c3ZvTENKQU1zXy1BUDI2ZmEydGhuVVV6SXFDZUJGZ29FOUp5THJPaExabXl5N1FHQ3NBcVE1ZHZaek50XzNLSUgxX2VwZnNqNEZmbXJMeWdUbzJGcFZCVG5aTTRQWkpud2U3WHcwanFaa0FNZnRlNVVsVDFOakwyYWNBQV9wLXNNU3d5WVdmMWxGdVVWb2JNNHQ3NjZXLTJVd29Sb19uQzktRG9BbmJVNXpuWFowV2ZYb25YRGJoT3l5RHU4VW94Q2lrbWRYMzYtWWVTaVZCRXN1UFZBYmJoZ2hSSXZOZEprVlFPREZWY0cwRnhtX2g2ZzExaVpPWE1LU3JtVjZDRFF3Vk1XMmRjT19GSWZzbk5ubV83YWh5VU4zWURJamh4bHlFMjJvM0VHZlFkMVVhMnFXbWt5OWk2eUtsWlRzb9IBtANBVV95cUxOc1Z5NnRyOU82bDdZR21Xa29WMktTUGQ2SFhITHJHYWoydnp3OGozQjZqYXlxNFF3REZiVVZpUWNxdFFrQi1PeVVXWTRIcl85Y1AtWFNGamJ2VlR2MExuQWVTOS1QOG5ObkNPVGZoZG1WUEVIZTZLOW1tZUNyT2RXaTFnc1hreG9ZdDh6NjZCcTluUU9jcEdKZzhMS2RnOEFldUlnUGFhMm9ZTU1kYTdTVVlYanVWQ3EtMlpFU0ZkTHI5WC00UEVIQ1RWWGtZRFo2dUdTbHNYSHpzcGYwX1Z2WUZlN2ZOZ0RDWFZLOHZLNFZ4cHlRdkhjYXE4QmxMaS05dkM2bklzbTQ0WEhkS2M0WV9BNEJZN3ZNOXBROENlUk13VmtaV0NFU0ZxOUZNQi1nal9OeHN4QzVtLVBYZFVnUVN6azFWM3RUcFpkeTZtTUl4RzZVZzlOQU5XSUxIVDdwckpVT1FzOE5veklpQ2phTFhEbk5XZk5rQUEzQlJvNVA3ZVlBQ0xqbUR3c3dXVmdPZHM0YXpLQWhzUm1NZDNkeHl1SjRQSWpyWTNkVUdZOXBBUGNM?oc=5",
 "date": "2026-12-23"
+},
+{
+"title": "Estonia - Trade, Baltic Sea, EU",
+"source": "Britannica",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZWnJkME8zLU9Ec05iU2phNTdXc1hBeF9qa0pNck9GZU9EUkR0QVpiLTRiVmxHQmF2cW55ekZFT3hxdlJCVHhvbjBHXzJoZk92bm10eWhMeFBlZw?oc=5",
+"date": "2026-12-22"
 },
 {
 "title": "See the Ruins of an Estonian Ghost Town",
@@ -1401,12 +1407,6 @@
 "source": "EU Perspectives",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUpnTHZ4RGtGZUV2a2hKaC1DaHVMSnZxZ2NkRldsZThwV0JxU3U5b050SmdfUnFLSnVzWWQyMTlreURFcENfQ2EwUUlBV2ZNN1RzaklweGVJUXd2RExSMXhMTUwzTGN2LWtRT1locDhvUXhaR2RRYThWQ2dhaUo1Wl8wbFJLVmlGYU81bERtWTBzQQ?oc=5",
 "date": "2026-12-19"
-},
-{
-"title": "Russia Turns Baltic Sea Island Into Military Outpost Between Finland and Estonia",
-"source": "UNITED24 Media",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkZFOTJJRnJmck1ZTUpJZkJOcVQ3dG8yR0FSSnRNU244dy14eTdEbGF3Z2M3ZEotM2FZdHc4UlM5RUJqNnNmdERaZDJ3YkVRVjFLZnUtd1ZaR1JDV3dTOXVuc1J0LXNBTnR5WFp4RjF5U0xJMFhQd2xtbWU0ZW5jZlpHOG9QS2hSVmU2WnpTT2RsWTJOYnczbEI5N1BNb05vWUZDaUY0dThudjVvYS1sTEQ0dVkxMGxadlE?oc=5",
-"date": "2026-12-14"
 }
 ],
 "ES": [
@@ -1519,6 +1519,12 @@
 "date": "2026-12-21"
 },
 {
+"title": "UK to Close Third-Country Russian Oil Loophole and Extend LNG Restrictions in 2027",
+"source": "UNITED24 Media",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUF9PYTVuMW5nSDZpU2JQaUszSHdlb2gzTDBoSldTWlRDTkRMWUVtelJfOFduWk02VzU4ZUNSbndaRGlCcUs3aHNjOWo5ckJrTlF5cVZITlJZY1ZfTndrR1hSWndoS3h4X0ZlVGF3MG54dW9tbW5uWll3MVFNM1M2cVRCVEliRG50MExrcVhCcmNfRVpZTmU0LUlmSDcxTkNmZUpRMjFHVVpqZDlib24xYjFmSVNpbWNlaVRXVw?oc=5",
+"date": "2026-12-21"
+},
+{
 "title": "Wilkes Professor’s Research Published by The British Academy",
 "source": "News@Wilkes",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbG9LWExvV2lWUEdldTdQSTZzcG9kOTFTT1l0U0dSZ1hEOGt0Ymkzb1g5dEpaYnByZjZhaDAxU2tSdXhTUDF4cDFoTFkyMTFSX1ZpQVNBLVItbVliTkY5THlsVHBBQjVfcGIyYWNpRVBMUjB6LXJZUWlnNDJ5amY2QWJ0T3RuajlRRnhMWG9xVDBiOUp1em5JTEprbw?oc=5",
@@ -1529,12 +1535,6 @@
 "source": "globaloilshock.com",
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85dE9LaVpFSnpfOWVYTjhpZnNUblRjNWNSSGVtZjJDWEMySlJHT3BrdDZGcVJ3MjY5elhjX3VtakJVLW9QY0c5WFBRUmNqenExV0NLaWJOS2Y0bGtEQzBEWEY0Q1hobGh2Q1V5NmxsV25KYmRqbVpCNFRn?oc=5",
 "date": "2026-12-14"
-},
-{
-"title": "North Sea - Fishing, Shipping, Oil",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuODY4N1F5SWh1TEJtVVBaNnB3N3VTNTNRSWZiWGtWZ0lmWXlPZ0NxNDItLXlGbmpEOHVFMElZY0ZaOVRKMWN3THBtRUxaLWd3WUI1OHJINlNVRk51akhCeVk4RkNwa3BXNml3?oc=5",
-"date": "2026-12-14"
 }
 ],
 "GR": [
@@ -1542,7 +1542,19 @@
 "title": "US Oil Heads to Greece for First Time in Four Years as Refiners Look for Alternatives to Middle East Crude",
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaEpRUXFkVktsLVQxYUNkNTB5bjZ6NU1SWU1DY0xlanBZNFBHNHpIRG1iU2kxU2VXZk9vRHBhOHB4bVRlZG5VcmlsRlVUVjMzNmJzdUd6STlOaHhwaWZodjhhVFNvMWN6V0hUcXpXOXVLVS00ZkZQSGRuUGdZR0k0TDNZQ0w4S1hVOWt2VTJIWWJHcFNYRGRHX21mNHJmUjBxbzZxSFR0V3k5SDBOUTZxcldVYV9BZjNkSkRiVm5meE9OMUZGMUxyRzl1WW5UUW1RTS1z?oc=5",
-"date": "2026-12-24"
+"date": "2026-12-25"
+},
+{
+"title": "Greek Olive Oil at the Top of the World: Sakellaropoulos Organic Farms at the 1st place of the 2026 global olive oil ranking",
+"source": "The National Herald",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaTJDdFBtcXRRV0NWRUg1MDZycUFSSjZhYlFlcnNJbkZrSFAxQ001eEdZTFczTV9BNjVmcWJnXzlyQV92UnZwc0lxUmtCNF92ZHZOTUxPNzlZeExsTUxYSUdBMGFreEt2aUgwRmk4dUhBUmt1ek53NHVnVWdRYWk0cE43UHRaVjk2cFV5b3k5b0JMZ3Q2UXM1RkdvSERMdk55UUt4Q0h2akJLUkxEV3ZIT2JEbHlBV1VvNlpzOF9VVWNuS2JYb005T1MxOEtoU0lIM05ucmwxRXMwWXg5UFNpVGxnTER3dGVBME8yYWtUUQ?oc=5",
+"date": "2026-12-22"
+},
+{
+"title": "Higher natural gas prices could prolong food inflation in Greece",
+"source": "US Muslims",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbk1ubDVrbnJtVUpzTXp4T2dMTURxbm91U1VKWVFKY1VXS1JNTjVORzdPZHdsQmFrSVlNcllCZnJsQ1hHLXNMRzdxMUYwZXNoX29IREFlb1pXZmZqNk4wOFZDVHRiUkl0c0RUd05DLWJyQ0hBM3dBWmxOUnpHTTRMSTBqN3RRQWpqUWdvVUZBV2l1NGYzRmNWZy1waHBydXBPQTZxWdIBtAFBVV95cUxQWExJa0haUG8tMFdHSWpXcGN1UWdpOHppYno5UDgxQWpHQlBPdVBFSGE1QmRUMTJkeHVnZGVwamhuRjNldjZGcWpSbVJZVXFZbWdyM3lwV2lPbW9uR2EwN2dhQjRLV0dnbndxTUMzNXFUVHBPWFUtQzhkWXY1Qm9aY1pucTUzREYxU2JRR2llTC1OZzhkeVZLN0ZkMDNjRUoxYUp1a0daaWVjZUlSWndtaWNoRE4?oc=5",
+"date": "2026-12-22"
 },
 {
 "title": "Mitsotakis Says Greece Is EU-India Bridge, Welcomes Investment",
@@ -1555,18 +1567,6 @@
 "source": "Shipping Telegraph",
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWlxTTNnSm9NelR3VmZqSnk1OG9sbVcxOUI4NlRLbDlpeTFhTXlFVDdDRjZFa3kxUFU1WXNieFVnYWFDM0hzUWRoMjdlWXNFMVVaYUl4b0swUkNVZ05QekxuRXlOTngwNzB6VFVnLVllN05helU1b0I2Q1FSdWR1V1k4RlNzQkVDS2FiN1JNMklHc3lKY0lqeEtLcmlqRWpjeTZQb0JtYWtWcUt6SGlGaEZjeW5fdWtRelhmV3RKS2dwSnlfRVhRQWR3?oc=5",
 "date": "2026-12-21"
-},
-{
-"title": "Greece's current account deficit widens in October on costlier oil imports",
-"source": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYXYzc3A1VzhDWkw4OW1NTlZybWc4RE9RQ09raEg2dk5VeC1LZjZTbXJNQWY4WFl3bjU0VzdtVV93cENmT1RyOFVhMXNZVkw2LWVRWHdlazFZcld5YjYtWHZabjRIWGprQjhOVG9WVE5Ya3I0UnRUQi1kemFjSmFsOWdldnd1QXY0R2dXc2VTdG9BOFFTR2dzN2o4OUw2Y2pUNHozZGxaVkVORWlwOE10TDAyNmpHZEY1ZVNIVnJjOXZxM0R6MjR3UDNWNzl4V0hHZFhObWM2NVJuMWlZ?oc=5",
-"date": "2026-12-21"
-},
-{
-"title": "Refined Canola Oil Prices & Trade in Greece — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SXzFCdXh2d1hscGROUnd1V0JZRDBqa0h4eGU3TEktUTJqUTFpQTJsYUlMUEc1MmphY0IzQ1lxcHozaVA0bGdvVWV5MkNxUTdITC1RZThhUnZhaUxCQ09BU2lNeDB1SlE0R19meA?oc=5",
-"date": "2026-12-19"
 }
 ],
 "HR": [
@@ -1667,6 +1667,12 @@
 ],
 "IS": [
 {
+"title": "Food in Iceland: The Ultimate Guide to Icelandic Food Culture",
+"source": "Guide to Iceland",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3T29IUWpWTUo1V05ObG5UcEYzQk1Gc21ld1o3QXNWNHFzSF9IVW0tOXg3bEdOTk9SZ2NXajI2S0ozam9wc05pai1GRnlFVlRULVB5UzBxbnc5WGhhVXFhUFpvemdFUVIt?oc=5",
+"date": "2026-12-23"
+},
+{
 "title": "2 polar bears spotted in Iceland killed to protect the public",
 "source": "WZZM13.com",
 "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObnhQY2hLSGhvSGU4cUFWSHNzTlhvXzZkZFk3MzhVemg3UGtoZ0hvMVFybmg5ZG95WmJsQmdpbVl6YkktekNacTlrbnB3QTRaRkZFY1QwU1RSYXZnc2paMWY0aGF0eTUxQzJUd1doQzhzaGV3ajVQbGNCc3JhNVpYTmNQQzhTc3B1TnJKRFc2dFBZc2RBbzlsa2pLbEFmcm02ZnRjZWJ0SzlZZ2lpZ0xnbFVYcmNUNVVPekNWZQ?oc=5",
@@ -1688,12 +1694,6 @@
 "title": "Geothermal Can't Match Wind or Solar on Cost, So Why Is Everyone Piling In",
 "source": "Crude Oil Prices Today | OilPrice.com",
 "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZnlGVVBsOFR6elN2RG5yNkZPR0EtTU1RMXZNRzBUZm42LXJneExnZ2FhX0xUU0dYXzc0cXNrbF9Sb2FhNDJvVUNKdmVmSjlHVjNwMF9YZXZ5T2JsUXNwNkRNQ0Jac1RFOEhlVnl0MnFCLXJoUXZBRXBhamFRSThsNE1NRWlpcHQyd05vLUFtYXhaV0hNemRLcktDM1QtdVZFZXBXem1LaGk0dDNqcTFXQ3BDTlZSV3E5YXNHbtIBwgFBVV95cUxOOXRfU181SERwdkJnV3RINDVPajRrX21aZEhZV05wSXIySHJ1WDBXQUJHQ1F6Q2JGS0dRdWl0SHdiU2VtQmlMR28tc0VlWkVOcFFjelRWbWxYMVZEbzdmWWdvQ2ZSUUowVGtoTUp0emt6MHJZWmZaSDlxUWkzZFJfTkFZY2Npb2d0NTJwaEpZdDdWd0dnOVM4UWlabHhFMUxQbEJhRjgxdUFEUTNrVjJXeC11RndCcjRVZFJjdGs4blBSZw?oc=5",
-"date": "2026-12-20"
-},
-{
-"title": "Atlantic Ocean - Fisheries, Marine Life, Conservation",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16TGZxTmp4SUx5ak5ONjF2V0pOenhzaFZKNENnTjQ5cHNJdnBtRnh1NVVZTHFTdkRSOG1NWEJYQ2FNendwbTVhOFJtOFZRWUZRNUs0NTB0QmNJSlh3QV9SeldHUFcwbFF4?oc=5",
 "date": "2026-12-20"
 }
 ],
@@ -1723,10 +1723,10 @@
 "date": "2026-12-23"
 },
 {
-"title": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
-"source": "Nikkei Asia",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNndtLW9pM1k0RWlyVjRUbnI5NjZXTTdVZnVQNjZmRjNRYmZaY3ZfZ3oyNDJGQWVOYnpXWmJrR1VQUXdkTDdialRNdDRweW5WbUdnNktZREg3NG5VbWJfTlFnVTRkYjVvZ2JYd2pBOXJzQ3lrMTRFSFJkX2Z5N05MVjY1akt4U1FiUGtzZEQxcnM2RWdzUko5NFJHSXpuOFhGNjV0NjNncU1EZHNrUU9MSUwzQll2aWl4X1dVczN3?oc=5",
-"date": "2026-12-18"
+"title": "Europe keeps burning more palm oil in its diesel cars and trucks",
+"source": "www.transportenvironment.org",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0t3a1N2Ri0zRnBCM0E0YTE5Zmdld0ZxN2JGT0xTNkpFMGtUblhxUEstOFh0d3pEM2d0eUFoWWR0Q29HY21BYmtZZ0J5UnJ5TWFneGVtRV9sdHVCNjRhUWtLM2VackhFczNfNGxDWFZpeS1RNXIwUWZCdmxoVzhEMDM4LTZSeEFnZ3p6dUtyRFdScW10UmhaRWhpZjB3b2NxWWl1QmVtcWt6Y2c?oc=5",
+"date": "2026-12-21"
 }
 ],
 "LT": [
@@ -1743,15 +1743,15 @@
 "date": "2026-12-23"
 },
 {
-"title": "Lithuania Greenlights Windfall Profits Tax on Oil Companies",
-"source": "Bloomberg Law News",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3BnUDJqZndnamkwSmlsZ1pRZlFzTWFnYnZYUnR5UHYyQ1dCcFp1VTN2QXJSdmk0ZFhoZmVHUFE2cVotSVNuNHRKbWR1aXJxd3FhUGo3LWRvR3ZxV2MyNGduVGw0UzRrQ3pFYUd6NGkyX1k2NHFzb3RwZHg1Z2RVZndMenJBWll4SV9rYlVTaF9FdmRIdHlBRERIeS0yNWw2RDlUa01MUnRNQQ?oc=5",
-"date": "2026-12-22"
+"title": "US Marines Train on Semi-Submersible Supply Drone in Okinawa",
+"source": "The Defense Post",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xcldXSFRLYWQ3TlFPYzNUbHJDVG9ZNFRfOEtwVDREbnhFUXdYNUlSWlotZmhhM1diVnhLWG5mRi12MGtPbWwtZXg1M1JwN244NlQ1VS1tVnh1Sy0xUHhIX3VQODBUcW9JcmxKSE1wN2szU20xbkJMMmtTN28?oc=5",
+"date": "2026-12-23"
 },
 {
 "title": "Lithuania Greenlights Windfall Profits Tax on Oil Companies",
-"source": "Bloomberg Tax",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHYxWVAwaGEyOWV2ZHJJYnB0N19GQUJtdGJoOEZDNUZXaDVfNjV0R1AyN1l4bTkySXBuLXl3aUd4bHdTZ0RIYkFwNzltbWc3X3g5RlkzVkJNVXhnNE1ZdDdyMmtQX210c0hQODd4eV9QOVJEdVNwSUVNWFVNSlN0eW9wTV9Tcm9ISVBSWi1vSTNCQWpLWFVhM000RE1tVzBDVWZGbkFPM2RVd251MzVtdmhSYmpPR2xwREhxUA?oc=5",
+"source": "Bloomberg Law News",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3BnUDJqZndnamkwSmlsZ1pRZlFzTWFnYnZYUnR5UHYyQ1dCcFp1VTN2QXJSdmk0ZFhoZmVHUFE2cVotSVNuNHRKbWR1aXJxd3FhUGo3LWRvR3ZxV2MyNGduVGw0UzRrQ3pFYUd6NGkyX1k2NHFzb3RwZHg1Z2RVZndMenJBWll4SV9rYlVTaF9FdmRIdHlBRERIeS0yNWw2RDlUa01MUnRNQQ?oc=5",
 "date": "2026-12-22"
 },
 {
@@ -1762,6 +1762,12 @@
 }
 ],
 "LU": [
+{
+"title": "Israel's violence may be part of plan to occupy East Jerusalem: Luxembourg",
+"source": "Yeni Safak English",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeWFQQnppNWZQRW5sS3QtNlhENFhCWFF5Y2JBNGIwRG1aMm4zRG90MUNoR2tTWnVuQ0U3ckEyY2JEcjJJaHdlMDFlSm03bUdmS2ZHUnBkNXdJWWxHYW9IQWtCWFpQSElWMHl3ajRrY2FTSHFGclF0LXFWdzBUNFJINFdSQ3FkT2hTRC1xcmZQeDRQTFRyTnZrOWQ1YWdFb09OQTZ3bFdxT2I2ZXc2S0V2bw?oc=5",
+"date": "2026-12-25"
+},
 {
 "title": "Fresh Whole Clove Prices & Trade in Luxembourg — Market Overview 2026",
 "source": "Tridge",
@@ -1784,12 +1790,6 @@
 "title": "Luxembourg has rebuilt its emergency oil reserves, but 92% are stored abroad",
 "source": "Luxembourg Times",
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUV6NWhiYm1mdGZOc09ycGxkbmlFYTlPVnN4OFZkVU5BMFZaTW51SmtpREJSbks3MTdUZEtUS1BZUndyaE1JV2V0R3hUZGRZM0taSm4tSTlqVjBkSDZLSDA4UlBmTEtiZndSN1pyNTBWODRmTDh1SzJfWUhvV2tzNkVjb3R0QWlHeUZVbF9BdWRKb2NWZHQ2ZVAwY19uMzRXdjJ2dkRlSXVUS0R1RjNySl9mVEIyNm0yTHQ1UHc2b1I5STF1YTNBV0VKc2Y?oc=5",
-"date": "2026-12-16"
-},
-{
-"title": "Israeli FoodTech: bringing the future of food to Belgium",
-"source": "European Jewish Press",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjRQQlowRTlRMFE1RWdIWmVKWmlEczhZQi1EUU9YZlFYcWRCTjFvUzhlaWxxYVRwVXBCejVaNl83bHJqM3ZJalFOdmg3MER6QlhwRUtyRlprM2lpbm9ZaWsxRXkyZEFldHMzNzlHMU1iOVRYSk5qV1JjREhGLUoxd2NR?oc=5",
 "date": "2026-12-16"
 }
 ],
@@ -1839,7 +1839,7 @@
 "date": "2026-12-23"
 },
 {
-"title": "North Macedonia (MKD) Exports, Imports, and Trade Partners",
+"title": "North Macedonia (MKD) Exports, Imports, and Trade Partners | The Observatory of Economic Complexity",
 "source": "The Observatory of Economic Complexity",
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EQWlRZmZ0R05WVV9xOWotT251a1JaOXp4R29HOUFCcjlWVEhaZWZDejhQUTdmaDMwYXY5MWFoNWhoWk44djVYZnFZaHdtQ0tnaGc?oc=5",
 "date": "2026-12-23"
@@ -1993,12 +1993,6 @@
 "date": "2026-12-24"
 },
 {
-"title": "Financial Markets Daily Report 24 December 2026",
-"source": "CaixaBank Research",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUmRZWUVEYjlDeVU1RnFEb182eXo0RVZ1aWEwenFYYm1xZGM1TDE4ckNXMC1LWC1NbFpBR3RCdnEwNGFkMHpCOEYzSTNheEI3QWpROFB3THhwLXVUVDNtYUFROWZocmdzZkd1ajZ5Umtkd1VuZGtxLU55VmNRNkk3MUw1bWNMLU5iaDhNZVdRYTd0NWZnMVpWcFprU2FmZw?oc=5",
-"date": "2026-12-24"
-},
-{
 "title": "Galp — Energy company",
 "source": "energynews.pro",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZV3FfaFl2T092UGVzNlluYzdhR2Rpc1BGckcya1pxTjByVUl1NV9nQWZaU1IwbFowYTBqcUt0T0hnb1J3aDZVSEJXQQ?oc=5",
@@ -2015,6 +2009,12 @@
 "source": "Britannica",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bndCaV9YQWdramxTMnRGWXhzaWltSno3Qjg5bVBmYkFtclpCbC1xdkFncFdOdmU0QlFKRjJRWEEzQXBIYXRjR01YQTMxbEZ5al9r?oc=5",
 "date": "2026-12-17"
+},
+{
+"title": "The price of the new economic equilibrium",
+"source": "CaixaBank Research",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT19JWW9Td0psUlpIYncwcVlIaS1UQ3NydVhDTFNYYWMzMndqM1JNNEwzck5IdHE1WmJhMThZWnh1dHBicmNFQ2JGcDlINEFVUlI2dkZLYXNWTnVGWXc1d09JeGZ4Nk5RYUZ2NEJocG01RGNHUk92a3pDQlhoWDQtQjVYVVZaTDhJNW9aWVNkcDdmQzQzRTRSSlBMMk1LNkhMY0QtWk1n?oc=5",
+"date": "2026-12-15"
 }
 ],
 "RO": [
@@ -2057,16 +2057,16 @@
 "date": "2026-12-23"
 },
 {
+"title": "Serbia nearly triples sunflower oil supplies to the EU",
+"source": "УкрАгроКонсалт",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVBmMnpURTJCWld5R09pVUt5cjFGb1cxSmEtS3FjeGJWSS1TenU1TnR5U1VhRlJlRXhrQXdwVTQyaXNaNWRnVHN5WlY5cG1WR0lNWXMxWGh3a3pTYXdoS0Z1X25uckZ1aXFLRTlLdXVCWmtBTDhWMUI4V0w2Z2hyRFlBV3lTejJpdkNibW9Nei1nVjh1?oc=5",
+"date": "2026-12-23"
+},
+{
 "title": "Adria pipeline",
 "source": "Britannica",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pek5md2pGal9nUGZmaU9WSXVQeVZLTzM1QVJGdUQ0ME1iNTZST0dyRHBmOS05QWMyQTEtVDl2cmVnV3NpZUp6OHV5aHpSNnNqMURiNE00TWdxRXM?oc=5",
 "date": "2026-12-20"
-},
-{
-"title": "Serbia factory blast death toll rises to 16",
-"source": "US Muslims",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbFpCZWFYZzMwVXl0NF9FZFBQd2wtQldBUVpWdldhdU5neWNONXZrdzFGa0t5aVpMTnZ1OE1XcTZsb3VFa3NaY2VURWpqSWc3Y3NuOVl0OVFYX0ZlY2M0MkRLRTFKNDVoSnNQZ0tfWUx0UzEtMlctR0RLd2lONVA3b1FNWXdLclh20gGYAUFVX3lxTE5udW5zaUNTUFl4UHh5eTR6ZEZ4UkdpV25ueG5Bc1JSVGdYUXVUWWRFNjdrTDdUVENzcEVBSVR6Um1SRmJDTFVOR3JUWnlhaGlXUXNlOER4WTlNOXVyZ1QwOXJWei1tWHY5MVk3Wl9nYW5QSEVDVk1FTmdGdXEyM00yQWNuQmV6WlB6bFI1WkFUMlA1TER6WnpC?oc=5",
-"date": "2026-12-18"
 },
 {
 "title": "US Extends Sanctions Waiver for Serbian Oil Company NIS",
@@ -2101,25 +2101,19 @@
 "date": "2026-12-22"
 },
 {
+"title": "Biofrigas Sweden AB Market Cap – SWB:1IO",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xN2FtSmhVWXlFOWlrY3Rsc3dzWFJiNlUzcEUtSzEyZ1ZzaExDcVJDZ3lBLTBGMzRCam5lWE1zYkdlMHpvNnlKM3pIY3FoUTRHM0RWM1k2OHJIaU5MaXVQb0V1cEVHVG9rUG91S2w0RzJXRGVi?oc=5",
+"date": "2026-12-22"
+},
+{
 "title": "Media: Sweden set to become major Stegra shareholder",
 "source": "EnergyWatch",
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NWVVqaVVud2x3MnFjY3JfQWthMTdCdzR4SkF6NlpKdTVtWEJ2U1NkNGM2eERQSk9GUTktQlpBa2tSYnU2a1lnTm5TeUdaYWhZVnVNRlE2c2VNUWlvNk9RdlFaNUlaVUlwbHc?oc=5",
 "date": "2026-12-21"
-},
-{
-"title": "Norway - Arctic, Fjords, Coastal",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13SmhZNXNfOVA0UlV5dEJtUk9BRjhsYk5wRXJfWGU1bXRYYlhVbnBIOVpqXzNIN1Nrd0FqeVNCSHdvT3g1NUpjZVBFZHRhRURTMzZwaFE0YXNBaG8?oc=5",
-"date": "2026-12-18"
 }
 ],
 "SI": [
-{
-"title": "Fresh Ginger Prices & Trade in Slovenia — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQYV9wN1ppOTFSRUZYVklBX3JvMVlPX3JETkJiYUtOVk1HQlh2RlVkaFNNODRLQ1BvRlZVV245UzVGdl9uLXFxUkYyYTVpRXRRZ0F2bFNHRG5tOWZQZzZNb2VnQTE?oc=5",
-"date": "2026-12-22"
-},
 {
 "title": "Oranienbourg orders two transformers to relieve its power grid, saturated since 2024",
 "source": "energynews.pro",
@@ -2143,6 +2137,12 @@
 "source": "CEEnergynews",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPcWNjZUVmM1NITVZKeWhkWlVTZ2p6Vkk4Wm1iV0hEcUE5UnFHTkh6eTVTQjA4U25aeUN2NVlYZ0xmZmZlbkFxMlA4U2lLUU9ZeDlEWG43cHJaS2JNNUdFRTU5ZTF5STlOOXUzRWEtNjZCWGs?oc=5",
 "date": "2026-12-15"
+},
+{
+"title": "Slovenia frees fuel prices",
+"source": "SeeNews",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RSXNwNUcyaEdXVVZYVTg5YmxpMnJfWnk2dnRkWVVvNFhGY3hiaFlvazV0Z0xpY2JvTW1MdFdNdXRKUXFtLXFwN25hMFU4cU1XM1dlNVJMMXJ1ME5OUGlTWmoxSnhoNlhwU0pz?oc=5",
+"date": "2026-12-15"
 }
 ],
 "SK": [
@@ -2159,9 +2159,9 @@
 "date": "2026-12-24"
 },
 {
-"title": "Patria 8×8 Armored Vehicles Enter Serial Production in Slovakia",
+"title": "Lithuania Targets Oil Windfall Profits to Boost Military Funding",
 "source": "The Defense Post",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83SmxsLUlJS0MxRzZHY20xMzhFcUhQUFpBc3Bua1VhaDBYUURyMDNmUE1yYjJlWGlwR3ZLYmhCY1JkbnA1aDhUSVRwMTdmSTAwblJJR0dCOFV4bEtVbVFfY3JELURlMlp4MmhfaURJT0pzQVJLTmdJRjZGSQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY2lMRUVnWUZzYm50QTBzNURqcURNYi1zdGJkR1pjUkU1ZzFVS1FrQlVTai12WHQxU1RKMzhHYmlLdzFrSGotZm1RbzZ4aUVGUXVoZlcxanpoUndwbS1TZlE2ZUNERmlJMWtBRF83Z1VwTmhyTTZfVmh6QmpkTEpxRkJLdw?oc=5",
 "date": "2026-12-23"
 },
 {
@@ -2179,6 +2179,12 @@
 ],
 "TR": [
 {
+"title": "Iraq Resumes Crude Oil Pumping for Export Purposes Via Pipeline to Turkey, Oil Minister Says",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNmdHF0VC1wZnB0dzFBeTlJcjZ6ZWZyWXFzV3RwUG5rWUZ4Q0k4d2hJQmlycEEtNmJXbGpNZ1BxV3RibGtzTjNfMXRncUxUczlLSVVFaXIxRF9EZTVSYmljYVJaQktOUXhzRUZxd2ZyOUlmTG41ZlpqYllPY2l2aTdTQ3RRVHRycGlzeG9pcy15cmhFU1U0ZWtUUmpuQ0pYR21zYkVyZHJxQ1Njem5rMDhnYnZaQjlMVVpGVmV4RQ?oc=5",
+"date": "2026-12-25"
+},
+{
 "title": "Ankara, Baghdad agree to channel oil revenue through Turkey for $17 billion trade route",
 "source": "Turkish Minute",
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPejhlYUhDR3dlbE1xbF9ZUGdveWxPbmljd3pkcmJ1RHlYTE92MFF4S0I5c0oxQzZOcnpxLWlXbnVFX1J3MXh6YVJIb08yOVVxbjB6eEJXOERpa1hjazYxNF9MN1hhUG5NR1RrcEdGd3NTbC1YdUg4Wmd1VUdlRkNWa0c1cEQ2cWRBR3V3MmpBVURpSU5HTDZvZ1J0ZDdwVkNCRkluMExKVGhTeU43NENuQTBKdjJRcldxekFnc0J5aVV5SXJ3OXfSAcsBQVVfeXFMTXNUVHRKSkE0MUpUa0NPYkZoZktwOXNKZGNzRXJ2cUttSHFvWjZXaEJRTXMzUWxLY3BJMGRqTm9HMkltajNEN21XRUM3b25rWXEzR0lzOG43bmZCcm5iU1MtWG1mMFpvT193cF90UDVMUDZlZUktNFM5MEpwcEp2X1l5RVhad3JDak05VjNMUFBfbTd4WXBUSGJnblVXcUsybXU3UmRwSzYyaHR0bHozOTE0aVZyXzJudTdvdEhoX1N6ZlFPb2FzbDhYOFk?oc=5",
@@ -2191,14 +2197,8 @@
 "date": "2026-12-24"
 },
 {
-"title": "Iraq Resumes Crude Oil Pumping for Export Purposes Via Pipeline to Turkey, Oil Minister Says",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzNmdHF0VC1wZnB0dzFBeTlJcjZ6ZWZyWXFzV3RwUG5rWUZ4Q0k4d2hJQmlycEEtNmJXbGpNZ1BxV3RibGtzTjNfMXRncUxUczlLSVVFaXIxRF9EZTVSYmljYVJaQktOUXhzRUZxd2ZyOUlmTG41ZlpqYllPY2l2aTdTQ3RRVHRycGlzeG9pcy15cmhFU1U0ZWtUUmpuQ0pYR21zYkVyZHJxQ1Njem5rMDhnYnZaQjlMVVpGVmV4RQ?oc=5",
-"date": "2026-12-22"
-},
-{
 "title": "Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil",
-"source": "Bloomberg",
+"source": "Bloomberg.com",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMUlBSTdqcDAxVU1EQ2EzeUVHRDluSFlvUS15ekNZb2k1ZWlGMFJaQ1d3aTFxZDZlanFVOEpqdDluVEptOEtHRXBCUktSRVlILVZUUU83QnlHREk5aUQ1aEIxNFpMaG5VS1lVTHZFcWZqdDJoa0o1R3ZXYmdtUjZ2ZjFzR0JKZ2RmZmRZb1R2a3pUSm1NTmhrY3pIV1E0MjhVSk5TalhTTXUxdnR4cnhPanEtaw?oc=5",
 "date": "2026-12-01"
 },
@@ -2267,10 +2267,10 @@
 "date": "2026-12-21"
 },
 {
-"title": "Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook",
-"source": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5",
-"date": "2026-12-15"
+"title": "Canada Says New Oil Pipeline Is Critical to National Security",
+"source": "Crude Oil Prices Today | OilPrice.com",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW9fSks0VWUzaEZUZFZqWW52cl9fb0dLU0ZMaFlyc3UtNU9FS1hmWEFHYXhIVjAwblpTWDZTbWMwbGRtS21XbUFVN2djazVxR0ZWR1BNbXI4SFc4amV4ZE9JRzJmRm80bzNDdjFSdFQ5cDZWTnNBUG1CcnFiVGQwM1BFcUlMSTlPOHZ1NWtDVmNiYnE3QW0tc0VzSlk1VEhwRXlhYy00ekxac3pWZm5XeTkybWUyNTJT0gG-AUFVX3lxTE1vWkFIUkxVRnlqZUpIcDhFQ1EwUjBaLVM2REZwUFNqT2gyS3d1dVoxYTFBdEZ4ZVl4SGphN0pxX3pCc29oMjdnN2lRSVVHczh5clRsVkhfZ2cwUm1jTGpWVDY5azFhR0pKelBrS1h5SGNfR3oxQVZMSDRlUU8wZlpoSXRsRkowaVNIZXFiaDhXSENMSk9DNnVXZ2otaFZVRzFBWUxkMTZkZVNiWlozMzhqTHRJbGNZc0R0akt4T3c?oc=5",
+"date": "2026-12-21"
 }
 ],
 "MX": [
@@ -2307,9 +2307,21 @@
 ],
 "US": [
 {
+"title": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVldVS3k1QXRPdHcyZTgxQm1NdTBJNTBfeU5IMERxSHlpSkxxS3N4WktpUDM1b2lsLVh6bVl0N1R6Nm1obEFaSTJOTzc4RmhKZTloNzN2a2d3NkNxY0x4ZlgteVFSQzVRbnkybnRYY3dFbnNrcEZjOGdreE1zLUU1cXpDdHp3WGMxWjR1Qm00eW0zZVJvUkpn?oc=5",
+"date": "2026-12-25"
+},
+{
 "title": "FEATURE: CANADA AND THE UNITED STATES: Two Different Oil Industries, One Stronger Integrated Continental System",
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU3lKQ1B3X1hnTVJYajliUklsU0h6RGQyQXBOWUtzSDd3TDBFVG9NUFNSX0p1T0E4RlBDUWV3cFdvVldDOWdBWWdUemNvWHNhbVRCdFRNb1ZMQTJmNUR4Rk16alN6LU4xS3dXY0NPQnlCdWFxNWh3UUhsUWo1U3ZEV05leHphQnZkMmlUZ1lpemU4TmhIMTlQVTdCMlBmVlhvdGlyUVpOYnA5TllMQ2dhOWJOaVhaU1VUNTJrN055Q2dFMkE2Rm16clNKSnRVSUZWa19EZWtR?oc=5",
+"date": "2026-12-25"
+},
+{
+"title": "RANKED: The Top Buyers of U.S. Oil in 2025 – Visual Capitalist",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTY0UlJnUlQwX2QxejJPVENvLXhudmxyRnczRVhPMTR5bV9xSmZmMFlTSGVvaVRNYmN6djBlZGVvMlVLUVVwZEloQXZpemdpWV94NWJFM0g3R3p1SkRpekx4Sy1MbVd2NzB3alIwMmZiNG9SNXM4eHRqd3pKUG1DbmoyRC1EazFHcU9wbGpyUjAyS0k?oc=5",
 "date": "2026-12-25"
 },
 {
@@ -2317,18 +2329,6 @@
 "source": "National Nurses United",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHlJNVVaSFpuYTBBcVZTamNOV01HUjcxQ1p0b25TQ2NUTDB3X25EMXhCVnpqbm5SWlpiY1NUdUpHelB2R21nSlJDdFZJRUZJWEJFOXM1RThEQ0JmbllXcXpjYy13NXNEQmhVMUFiWnhSM1VWU0JSSGxadmlDcmhRUTZDRVNoRWJQcWVURkpseVZaWXd6aVBfZS1yNA?oc=5",
 "date": "2026-12-24"
-},
-{
-"title": "RANKED: The Top Buyers of U.S. Oil in 2025 – Visual Capitalist",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTY0UlJnUlQwX2QxejJPVENvLXhudmxyRnczRVhPMTR5bV9xSmZmMFlTSGVvaVRNYmN6djBlZGVvMlVLUVVwZEloQXZpemdpWV94NWJFM0g3R3p1SkRpekx4Sy1MbVd2NzB3alIwMmZiNG9SNXM4eHRqd3pKUG1DbmoyRC1EazFHcU9wbGpyUjAyS0k?oc=5",
-"date": "2026-12-24"
-},
-{
-"title": "U.S. Oil Reserve Hits 43-Year Low as Trump Aims to Tame Prices",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVldVS3k1QXRPdHcyZTgxQm1NdTBJNTBfeU5IMERxSHlpSkxxS3N4WktpUDM1b2lsLVh6bVl0N1R6Nm1obEFaSTJOTzc4RmhKZTloNzN2a2d3NkNxY0x4ZlgteVFSQzVRbnkybnRYY3dFbnNrcEZjOGdreE1zLUU1cXpDdHp3WGMxWjR1Qm00eW0zZVJvUkpn?oc=5",
-"date": "2026-12-23"
 },
 {
 "title": "Middle East Supply Fears Lift Oil — What's Driving USO Tuesday? - United States Oil Fund (ARCA:USO)",
@@ -2351,6 +2351,12 @@
 "date": "2026-12-01"
 },
 {
+"title": "International maritime tribunal denies Argentina’s bid to halt Falkland Islands oil project",
+"source": "Jurist.org",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3BvZklTMkU5UVJHMi13aUdfYnY4cTFPYTI2ZjN1aWk3MmRjREdBVllIa25ZZTRkSTB6MFRhSjcyMWhLS21HcWR4YWEtd0RGLTNpX1MyYWRIbkdWb0xYV09VNmRIUlk4V3hUYnh2eXViVWFuaWtGQTJDaENaS0U2S3lLS0paZ1k1ZXNmYzBjMUY0aWZZaWx0ZHNxc2x4ZUFROE13QWstNzlHR3dyTnRFVk44UG1EZDlHQ1dIaVd5UkdIdjdKMmc?oc=5",
+"date": "2026-11-29"
+},
+{
 "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
 "source": "Reuters",
 "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
@@ -2360,12 +2366,6 @@
 "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
 "source": "Crude Oil Prices Today | OilPrice.com",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXUzT2tia1NGTXZ3WUdKQWt0QTM0cEd2T0tZZUp6RUZBcXFwZXZ2Z1I0UnNxRm1fRjlSQkNfR3JkTW9jR1BldDMxU0M4X0I4THFSOUJTTUV2UnFJOEFoSUREbWRmVzljVkZZclpEbkJRRUpkQTZYaEFTOUdhVjFLdnUtSl9zOEZ5clZDUTRVLUl2ZUdNaEJuc3ZBYUJreHhKb3ctQkRIazluTVR5bmIxS2VvRDVZQdIBuwFBVV95cUxQWktoRlpoWGpDU0ZtUC1jXzhEcnpzWE1iZ2pWR1VnMEkwbmE3WkpRcnFtZTI5SnJsOFJ6TXlxMzR4aWlyWnVBTjNJcW9BaXJyUWt0bm83bjM2TGVmM0pUeVplby1QdU9Td0gwOTZfaGVwYzJ2WUIyR0NCVlYwTVkwVDdQTE1JS2cwenJSQkxHYWJ3eFVsWE1LWVFaYlBFMDdGZ0EzSWlSWllJZ2NIUklDc1RVOFJwUkViSjh3?oc=5",
-"date": "2026-11-29"
-},
-{
-"title": "International maritime tribunal denies Argentina’s bid to halt Falkland Islands oil project",
-"source": "Jurist.org",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3BvZklTMkU5UVJHMi13aUdfYnY4cTFPYTI2ZjN1aWk3MmRjREdBVllIa25ZZTRkSTB6MFRhSjcyMWhLS21HcWR4YWEtd0RGLTNpX1MyYWRIbkdWb0xYV09VNmRIUlk4V3hUYnh2eXViVWFuaWtGQTJDaENaS0U2S3lLS0paZ1k1ZXNmYzBjMUY0aWZZaWx0ZHNxc2x4ZUFROE13QWstNzlHR3dyTnRFVk44UG1EZDlHQ1dIaVd5UkdIdjdKMmc?oc=5",
 "date": "2026-11-29"
 }
 ],
@@ -2377,15 +2377,15 @@
 "date": "2026-12-23"
 },
 {
-"title": "Piadina Prices & Trade in Barbados — Market Overview 2026",
+"title": "Lentil Chips Prices & Trade in Barbados — Market Overview 2026",
 "source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GWDhXbXlfdXprS2Vxa2w1RllpQkNnOVFxTTRDcFBsN2FidERDNVNYZmtRc2pvclpuWGxpa3ZiUHdFRmJxZU9tSXhoWVhmUGoySUhjNUhqTlowVHZlTEE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BbGJhWUMwbVh0ZFA4dG9fQjVnMU9EVFJOelpESmY5ekktVzdsVG01M3RXWGllaG1rbUtVTUI2QTJOTV9MQWE4MGVJZ0J3QmZOa2tnNjRCNDlEeVdNSE16LTVldk0?oc=5",
 "date": "2026-12-22"
 },
 {
-"title": "Dairy Free Chocolate Pots Prices & Trade in Barbados — Market Overview 2026",
+"title": "Piadina Prices & Trade in Barbados — Market Overview 2026",
 "source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LY1Yyak44TW1rSVVnM0g1Z0c3S2FYcXRudXQ4a2I3VktuRzBfSlhaMURoLXd5Y1l4aktZYjQyelJKQWl2Yi1GZG13Qm9JUkFnc1pUdXpFWURadzlIdU8wNGJsVndSUXlFWmhEV2wxN2NTT3VUd1E?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GWDhXbXlfdXprS2Vxa2w1RllpQkNnOVFxTTRDcFBsN2FidERDNVNYZmtRc2pvclpuWGxpa3ZiUHdFRmJxZU9tSXhoWVhmUGoySUhjNUhqTlowVHZlTEE?oc=5",
 "date": "2026-12-22"
 },
 {
@@ -2402,6 +2402,12 @@
 }
 ],
 "BO": [
+{
+"title": "‘Two Paths, One Vision’: Different art, common thread by August Burns and Elliot Burg",
+"source": "Rutland Herald",
+"link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNekd4dWxETjN3OHBmenp0YVBoeEtmVGthdzdMZWd6WEJYM0kyTWkzVE9FQlQwWkE3TmNoWlBhTzl6Q1dPUUg5Yi1nb2ROR29Kd0cycGs2ZHcwaUljRlBCUUNHai1rb1ZJb05TQWZoNF8zWWtQUWZRTVZTRGpoZjhGUDU5Tk02cHNDT280bHNVWXMwRTVudkphWExxdFlfZUJwcHdPd0M0Vmhtd05Bcy1SM19pM05KR3Npd29mQlNfLUh6VFJSMUkxWVZKZ0x1anBxTGozOE9JVk4tRUFvbFV6T1lpdEZtQ2Zwb3dkYlNnX29GcDBCSHZtQWxGd1JuYlVuZ3dyamhCdHlqYndLNXI4?oc=5",
+"date": "2026-12-19"
+},
 {
 "title": "Luis Arce",
 "source": "Britannica",
@@ -2425,12 +2431,6 @@
 "source": "Britannica",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3a2FFYkpsZ3hYUGtfQ0l5V2s5Q243bEhsQkp0ZUFCYXF3TTkwckFrc2kyTFJ6eEIwaFJpWVRRSjI5WW5wNWFUcVZMQjVuamR4TlNBUmhiZk9JaFZsNGV1TGxVMkFJQ0cySUg0M05SN29Tamt5STlJ?oc=5",
 "date": "2026-12-16"
-},
-{
-"title": "Bolivia - Andean, Spanish Colonization, Independence",
-"source": "Britannica",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFM3d0V0NVJjbnRlV1IwamEyOEpRY3dCSEJqQVcxcEw3el9DamR5aVRpUkkxRVpleXhPLWFiVFRhajFfMGJaS2Z1RHVMd2JlbGRuVXBBR0pKWFV0Wk1VWTRLb2J4R1NWVkI5a3R5dGNzNzZPckhnOHZxX1JaZ2RzU2pRWQ?oc=5",
-"date": "2026-12-16"
 }
 ],
 "BR": [
@@ -2438,7 +2438,7 @@
 "title": "Brazil’s Petrobras Makes New Oil Discovery Off the Coast of Amapa",
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObUNzcTRGZG1fazZqa1R4ZnRuemgzNDd4REFtM251VllFSEg1NU9rVWIyeDB3X01VSDgxYngzRHlGZld2b3ZzalNwaGpBSG5VVWdaN3VDLWg4M0lGNGh0cUcwN1FRTkFleTlTLTNNZzhDS2kwUk5pb0NxY09wQlBObXFaa1d3SXNwa0gyWG41aHpIY0hNMG5RdGY4bw?oc=5",
-"date": "2026-12-23"
+"date": "2026-12-24"
 },
 {
 "title": "Brazil's Petrobras signs contract with Yinson to build P-88 FPSO",
@@ -2473,6 +2473,18 @@
 "date": "2026-12-25"
 },
 {
+"title": "Belize and Guatemala to meet in Washington on January 19 amid escalating Sarstoon tensions",
+"source": "Belize News and Opinion on www.breakingbelizenews.com",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0xoT0dxN0wwVGVVZThmVloxOHBsbllHb1hsVWNGR21DVzFYS0VlNEtqYmNhcThtekgtX2NrMkhNT2NjTW9iSkRNbllRdS1CbHp0cE5kYUhaS09wbHV0TThBTXRrV19ESDFvREVVVl9xRnJCRkQ4MURRS2lIVW00RDk4OUNHRl9GUjExQkhZVGJaejgwY250bnppV0RJZlIzc3AxZ2RRWUlYemc1NVJUWUpseVpERWNJaVNaWWN0Tzh1YXJySnh0d2pfcGg5ZTByeHJv?oc=5",
+"date": "2026-12-23"
+},
+{
+"title": "Polyphenol Rich Olive Oil Prices & Trade in Belize — Market Overview 2026",
+"source": "Tridge",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMVdDWVZrbFF3c2xvbHZjQVlpWnJOOGloWkdKOS03a05ha3hZYlZBN0xSeDBaTnVmX1lZOTMwNDlraVB5RXlKbXlaLUtabzRVc28wcUJaQmF0RUxiQlQxcmFUbXBoTG9FaDlMNzFJNXBHNTZfWlE?oc=5",
+"date": "2026-12-22"
+},
+{
 "title": "US imposes visa restrictions on alleged Chinese Communist Party agents",
 "source": "The Straits Times",
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVBJSFJCMm5PNG9hNFBaa0VKZVhUcFVmVnEtMExaUEhyY2lKRWI5ZGRMaF8xQy0wV05WcXlfUDdoQTRqOU92bWt3WThrSFlpSC1CWUFtQTRldHFWR09uM0hhamRfUlkxWWZTSzQxS002bjdwT04xd05mZjE2dFFkWGhwbDNVcWVhSjR6VWxacUpIZXNXMlFlOW1LRlVqdWhLaUQwN1VlRVFaX0RicklUSVlrVkRFUy1CWGpB?oc=5",
@@ -2483,18 +2495,6 @@
 "source": "Tridge",
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JTkRaY25ObTR4T1J2bXNZNksyVmdhR3I0MXB0dkpvVmJTRW1kM1lZOThaLXRNVGMxZER4Q0dBWUhYT3VhNXdTZjFwNnhjZlU2akQ2NFBWbjJMLWRM?oc=5",
 "date": "2026-12-20"
-},
-{
-"title": "Polyphenol Rich Olive Oil Prices & Trade in Belize — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMVdDWVZrbFF3c2xvbHZjQVlpWnJOOGloWkdKOS03a05ha3hZYlZBN0xSeDBaTnVmX1lZOTMwNDlraVB5RXlKbXlaLUtabzRVc28wcUJaQmF0RUxiQlQxcmFUbXBoTG9FaDlMNzFJNXBHNTZfWlE?oc=5",
-"date": "2026-12-19"
-},
-{
-"title": "French Dressing Prices & Trade in Belize — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jNGVKSkNXWFh3MlNCRXJCcF9tM2JZS0loTUdsX01JWlhMbXZQZnd2R0d0cFpDY1hsVzRfNDNBOFBlcWVpcEloTzFCcmVtaTRlTFVsRU9iVnF2aGVXdUhtMlNNZ0dqSHNm?oc=5",
-"date": "2026-12-19"
 }
 ],
 "CL": [
@@ -2511,6 +2511,12 @@
 "date": "2026-12-22"
 },
 {
+"title": "Polyphenol Rich Olive Oil Prices & Trade in Chile — Market Overview 2026",
+"source": "Tridge",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaR2o5Q2lfUk1IWEJRYTdWdjFEYm1ERnA4cTZPZTZnSm9sbVZLU1NGNjZXS1hMOVQ2M21yemFTRXpfRm1OTkRiS3Q4a1pkczh6dHFPZG9VQTE1Z2JTU0VCMEJMbnhXWndqOTl2Rkh0YnlQY2dxd0E?oc=5",
+"date": "2026-12-22"
+},
+{
 "title": "Chile Oil Spill",
 "source": "goSkagit",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3hhX1FyQXgyaHV6ZnRHaDQ5OUoyelZDZkFBX0NIZmg1MC1tNDNGRlpKRTVJNW1MRXBJbjFIMmJURDZaQzl5a1Q5Q1k2X3lTd3Y5VXQxOWpNOENwc1F1Q1JLRTh4bXlqTjc5b3B6SGxqMlEyc0M4a2pZTEdiZVBuaUV2bFotRUIxT2V0TXNUMk9VcVQ5Yjk5RjZLWmpnTmtR?oc=5",
@@ -2520,12 +2526,6 @@
 "title": "Chile Oil Spill",
 "source": "WV News",
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSExzSjJZalRTUWFYb2NwQTFtU2JHMnpIN0lXU0RHRlczQXh1SkdNb2l4QlVsbDhwV19BNTJZUjlnZGRtWnJBZ2lXd1pMOWJQM05wWTdqQlBKSXl0eTJIMkdkWENTX05CWWVQYXRQdjAzX3Z1VTdkcmlOVjFQZGlibVF3d1NLQTJOMHRvR3hPMnJNVHVKSHhxMHdQRlo5OFdtM3Vr?oc=5",
-"date": "2026-12-19"
-},
-{
-"title": "Chile Oil Spill",
-"source": "Dayton Daily News",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmxNLTZDNHNCREpHNjRIZlJTLXJxTEhlZTZ2VUlGVm1QR0FlM1ctX0N5YjJEWGZZTS1idHd4VFRlR3E3cWV0VjBMSDVGNE9FNG1CY0FLTWtMbW1peEhOMFZmcTA3dWFuajZPd05sbDdET2wwSklaM1JrdjNucTNDWUd5c0N6QzRCSEM0ZHFfUTZQMU1rUUEtVzdBUnJfcmx2TG54Y2NjQTZsbDNv?oc=5",
 "date": "2026-12-19"
 }
 ],
@@ -2537,9 +2537,9 @@
 "date": "2026-12-24"
 },
 {
-"title": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
-"source": "Crude Oil Prices Today | OilPrice.com",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTJ4Rkx0ZGg5VHI1MWJhNVlaQVdwVld2UVJoMExZWC1GQmRxcXpsblJLelhjMl9wQ3Y3dFNTRF9LQ2hJMTFTbjFlSkQwczJjdmNjRkR3NUVRXzJwdlJTLXNQMTlpX1Nkb3hrOEFkS1I0UUk4QS1ER0R5Y05CX3N2ZlJRdmpOcHNwTHVnb1V2Y1pjWW9IVm53SE5DdHFRUmhiRDBXaUFMcG1jU3ZPOThR0gG0AUFVX3lxTE12cG50NWhxLXdTTTgwMkg3azFsNkVuMUpFb21uZ1ZURmV3TjhIdUMzcXctYWVQREFsNUZpbFpLWHU1MkpBa2d4aUxCM24tU2RKMVQ4S3lqTVU3aFZGTGtrdjJtQ1JDQUFGMFliSnc3VWJGZDdlbTZhZjFja2NIMXpSSDdaeHNkOXk1Uzh6S3lDY2JZLVRuZDFLUk0xYjh0MjUwNldhVWhjSGZTVmxXVkZYUE9wMQ?oc=5",
+"title": "Moody's Affirms Ecopetrol's Rating and Keeps Negative Outlook After Colombia Move",
+"source": "energynews.pro",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRFZrN3FDdkdYbW9oV2Vqck5sWVhWUUQ3cDFPRGxQN29TOGFHbWkxZ0t6NnJaVjdxS2hRUmU3bnFHSG1PSzRsNmVIT3l3U2ZSNC1ERlRubWlWOXRIM3Bwc1dvdlJSYUdVN0JTUUw1MjM2T0cxR3J6Z19nMzJzTkl2aVJHam0yZFBSWTViRE9hRFZjNTJXYlBjdmg1OHAteEVPNlJvUQ?oc=5",
 "date": "2026-12-21"
 },
 {
@@ -2563,6 +2563,12 @@
 ],
 "CR": [
 {
+"title": "Costa Rica integrates sustainability into its meetings tourism proposal",
+"source": "Travel2Latam",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDlKZnhXbEdqa1RsQk1Gc2JVTjYydEgyMzRLaWEyd2V1d2NxTk1MSkVBV1hDQ1VEYlpLdTN0clVyTFJHWW5Ta1FJTUVVNDkya2hNdGduWk5iOVdKUEw2ZWRrcXk0eThtR2gzemFIVmtlUlFWQzZYdGFhbVl0MFN3LUtZVEIyYVJRV084QWZGdnBTaUpablpvcWxqQ0hiaWRyMG1UdXVKRkUzUm9WcWc3Sm56MDNhVjQ?oc=5",
+"date": "2026-12-22"
+},
+{
 "title": "2026: A year in review of turmoil",
 "source": "Latinoamérica 21",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WQTlkaTJKblRPSUFUTzhPZGk0UjJ0Szd3SjVxc0pJNlR3SVltNU1handmVzZHMmVURUJrLVpZaUZkSVJqQ3ViMHoyQnJsM0xDTUtndWJRSTJQeGxSZWg1WV9lWlJGRTRLWEt5U3JzWDZzQQ?oc=5",
@@ -2581,16 +2587,10 @@
 "date": "2026-12-17"
 },
 {
-"title": "The IEA Still Sees a 2027 Oil Surplus, but the Gap Has Narrowed.",
-"source": "CEOWORLD magazine",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9maDR3MjhmQWx2QTZyZFNVZlhlUUVQZ2o4YWdXa3BYbmNYUmtDQTVPUHZxUWhxUktOMmhySnNlN3FtZEZkVk5pTjV3dVRBN0xlbjVQOVZlZ1NUQmRjSXd3amdIdFlMaHY5Sk84aXBwaUNwWm1LUVFMX25rUTdHZ0pWUktRSE5QT3p0TWpYOE1vb0RJVzhJQlJzMGhqZG1zSmlBdTJ0X0dLdjRh?oc=5",
-"date": "2026-12-10"
-},
-{
-"title": "Crocodilopolis by John Manuel Arias",
-"source": "California Review of Books",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQRlpZbXpxeThlV3poTnc3bHdGSFhjQ2dhOUFobmQ2eFNlaUZ5SHBoQnkwa2VOOWhjN1pudzhYMFNMb1d1QVZFcjQ1SlVhUTdHS1R0VFZKZGQ1SHRBZWpzakZDc1lNdw?oc=5",
-"date": "2026-12-10"
+"title": "Petroleum drives Nigeria’s Q3 trade growth as non-oil exports retreat",
+"source": "IntelliNews",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0pQMHNwNC1fXzBBM3VGczZLVU9nTlhEUzRBck10Yy14dUM3Mzl3c3R6UHhoQUg2ekc1RHJ2bDNDU3ItUjVraGMtZUdjVnFwellIUXdUSFVleTg4d29oQ003djJwQjFlS1B2d051SWVxTXZOZEgySVROM1ZZZ3BXOGFKMmhzUHlVd0FZYkZnM0xqR0pXMWpQSFVLMlB0Zw?oc=5",
+"date": "2026-12-09"
 }
 ],
 "CU": [
@@ -2613,25 +2613,19 @@
 "date": "2026-12-23"
 },
 {
-"title": "In 2026 the U.S. became both Cuba’s biggest threat and its largest trade partner",
-"source": "WLRN",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rR1JhUTVZTEtYdkdHcnNXc21xVWt0alRXN1h0bURYc3ozbGp6dU1qY1JDbDNwYW1MOUZtdGdzS285aTJ5bGdvWWI0enB4T3NqMFdZcy1YR0cxLXVOaXpVN2dyY201aUNmQk9Ub2p1RVVrZ0ZXMmc?oc=5",
-"date": "2026-12-23"
-},
-{
 "title": "Fact-check: Rubio says 80% of Cuba’s energy comes from US",
 "source": "WRAL",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXhZOVB4cW96M3RKcXpGalVDdE1idXlvdFdFVjFtd3hIYlBURHNnSFQ0dndQcU1KZlJmd25UdkdIWm1XZGI1ajZQT1hNdXVybXRfbVNZSmVxU1ZMaTNuREw4dGZpT0E1OEh0R3hpRVp4Mm5TbkpXY3dwYkVmTElJeklyYVRhd0tNenloM0ExYUlIU0ZWWjZ4TkExMA?oc=5",
 "date": "2026-12-23"
+},
+{
+"title": "In 2026 the U.S. became both Cuba’s biggest threat and its largest trade partner",
+"source": "WLRN",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rR1JhUTVZTEtYdkdHcnNXc21xVWt0alRXN1h0bURYc3ozbGp6dU1qY1JDbDNwYW1MOUZtdGdzS285aTJ5bGdvWWI0enB4T3NqMFdZcy1YR0cxLXVOaXpVN2dyY201aUNmQk9Ub2p1RVVrZ0ZXMmc?oc=5",
+"date": "2026-12-23"
 }
 ],
 "DO": [
-{
-"title": "RBD Palm Oil Prices & Trade in Dominican Republic — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ddmw0UEpfdF9YYjZtMXZVUmRXd1ZOblFyX2RGMkJxcWNiWDVCZE1DajA5Q1BlM1V3Yjl4TW5XUE1qQ1BsOE40Z0o4TE9pU3FNdDNsZ1pQdC16aDJXOS1RNFh5NHA?oc=5",
-"date": "2026-12-22"
-},
 {
 "title": "The East African: Food insecure South Sudan banks on oil money for agriculture",
 "source": "thesentry.org",
@@ -2645,16 +2639,22 @@
 "date": "2026-12-21"
 },
 {
-"title": "U.S. court hands Russian hacker more than 8 years in prison over cyberattacks on oil and gas facilities",
-"source": "https://theins.press/en",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HTFd3RjUtSFBPc0pLYlE0SEhIcVVuQ3RWTVJEM1g0ZXVHNkp4OWNKNkVMUGExYktWMDVmX09pQk1KbVg4S29PaTV2RQ?oc=5",
-"date": "2026-12-18"
+"title": "RBD Palm Oil Prices & Trade in Dominican Republic — Market Overview 2026",
+"source": "Tridge",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Ddmw0UEpfdF9YYjZtMXZVUmRXd1ZOblFyX2RGMkJxcWNiWDVCZE1DajA5Q1BlM1V3Yjl4TW5XUE1qQ1BsOE40Z0o4TE9pU3FNdDNsZ1pQdC16aDJXOS1RNFh5NHA?oc=5",
+"date": "2026-12-19"
 },
 {
 "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
 "source": "The Record from Recorded Future News",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQRVlZMGlHczVVZnFrSEUzTjJ6NEVjTkpYc1dCX001LTlYdU5CM1FXTmdUV0dvZklrOHZEUkZTdV90Z2VHX2xucE5PQ0RaZWpTcjRpU0RmMDU3a1l4TWJVWWRKSVk2MmtEc1h6bXMyWVJRUQ?oc=5",
 "date": "2026-12-18"
+},
+{
+"title": "US soybean meal exports reach new record volume",
+"source": "Michigan Farm News",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWW11Yi1CdzB5N3ZadGMxYWk3ZktKaVR1R2I2UXIydklwSlhxanFsSEpKQm1Yc0dpN2g0OG9mZlFibkZuVE8wOUxjVHEybGhvOXpkam1LUGdKUHlwaVBFYU53Y01SWmdrQzRZeXVvU3BPY2x3djNwSzhRbkZkQW0xNlJmeGNqZUJ4Z215cjZnSTVjbDNZbG13WG5uUFk5QQ?oc=5",
+"date": "2026-12-17"
 }
 ],
 "EC": [
@@ -2741,15 +2741,15 @@
 "date": "2026-12-20"
 },
 {
-"title": "French Dressing Prices & Trade in Belize — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jNGVKSkNXWFh3MlNCRXJCcF9tM2JZS0loTUdsX01JWlhMbXZQZnd2R0d0cFpDY1hsVzRfNDNBOFBlcWVpcEloTzFCcmVtaTRlTFVsRU9iVnF2aGVXdUhtMlNNZ0dqSHNm?oc=5",
-"date": "2026-12-19"
-},
-{
 "title": "Europe still buying ‘land grab’ palm oil as new rules loom",
 "source": "SourceMaterial",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRITXJaTzdKYVJzUUJrVzNYWU9mYjZFcWhRRTBhN2lUbWtmazNGOW82QkNxeWxOZnpOME8zaWZMbzg3YzhGVHMwVy1ORno5WXhkTDN4a0UyWGFFblBFVTFwWWdXYm9UQXNBaTAxc1dzd2x5WEhjYWhxYjY1SG1lSENONDlNZGE1OWdnMndZT1FjWjREWmVrM254NA?oc=5",
+"date": "2026-12-18"
+},
+{
+"title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+"source": "POLITICO.eu",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2pob1BKQjNVWnQyZF9GSjVDckdIN3pROVpqc2N0OTZEWElTWFQ5SW81QTZRck41NzdHRDhSYUZONDJrSzVwamt3SWVpY3FzVGhaU1lGaUJ2dmNwNFZwd0lPZ1VyUF9PVnp2Q1FiLVRrS0RzWjVEZEhNYUNNaTVCc0FmZEpjMnZReXZWZnM4Uk5IdkxrbVRF?oc=5",
 "date": "2026-12-18"
 }
 ],
@@ -2787,12 +2787,6 @@
 ],
 "HN": [
 {
-"title": "US authorizes military support for ICE deportation flights in 2027: Report",
-"source": "US Muslims",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTFzWDI5TjUyMV9WbklsYUlReDA5S2tpend0M0t5THZPanRrQVM0SXVGMlo0Y3htTTlBbnQ2VHZnNFpNNGpOck8tYWJSSE03RWp5UkRPd0VQV1Z4OFctU1JIQUd1UXZEZF9lejV1SWpSb0paQ0czNV91NG4wMXJyZlJJRXB3OGV0bVZ2azk1UTFNNlhoR0pTSDdMazdER2NOZWVhNzZZWUYtY1VHZHlzV9IBwAFBVV95cUxQdVNDSTdNRmlOQ3JIc285YUJzblBJaWd0ZzNIOHVCZlRSYkM2YlU5TE1tN0xMZlVObE1vRTFDbWYzT2NZV1ZtR0l2eVZfeEh4STd1S1BOTzN6TVpBd0owN053QUNZYTMwMllRMWQwNHJTRFlYWlVUWXdxVTQ2Mjg1OEJxVFRjRmduTTIyRVdEaUpNQUlsRWV0akY2U2FvN0RDT3dFcGdoZ0VQNkE5MXdKWE1VWjhsTXRIZFVJYUczbW4?oc=5",
-"date": "2026-12-25"
-},
-{
 "title": "Hydrocarbon potential identified in two areas of Honduras",
 "source": "BNamericas",
 "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjlrYkJrWGY2VUhMRnFobUJCZUdLdUtWbWVOYlgyNmZoMW9HeWFERGpDT0hFdnBBVHJVd1R4RGFDSm9laF9qVnpxMW5nc3ZYd081NUxDeElyVUJwdGNWc0hvZlhiLUY2Q21abzJhaUNZdVVZYlRBaEJUV2E4eXJVZUtwSUM1aVJfNi1PYVJ4RzJtcjY4ZHdZ?oc=5",
@@ -2815,6 +2809,12 @@
 "source": "Mirage News",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTZ5czZhY3VPeUVxWnBaNzRUZUFwamdxTlFCaExZbVI4VWpyOGtEM2xJVUJTLXJMa2VFaE05RkxCYXU5bHotc3loZ1d4Qi1WdlVIVmtRcm02ZmFCQW9UVzdxNWVaR3BrOXA4UmhFSFNtRk9BbVRmSWR1X1Q1S01jMW94ajVHUHJD?oc=5",
 "date": "2026-12-19"
+},
+{
+"title": "Europe still buying ‘land grab’ palm oil as new rules loom",
+"source": "SourceMaterial",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjRITXJaTzdKYVJzUUJrVzNYWU9mYjZFcWhRRTBhN2lUbWtmazNGOW82QkNxeWxOZnpOME8zaWZMbzg3YzhGVHMwVy1ORno5WXhkTDN4a0UyWGFFblBFVTFwWWdXYm9UQXNBaTAxc1dzd2x5WEhjYWhxYjY1SG1lSENONDlNZGE1OWdnMndZT1FjWjREWmVrM254NA?oc=5",
+"date": "2026-12-18"
 }
 ],
 "HT": [
@@ -2837,16 +2837,16 @@
 "date": "2026-12-14"
 },
 {
-"title": "Little Haiti native creates luxury hair perfume brand MAPAON",
-"source": "The Miami Times",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVFVHVVd1OUVvSzhYWGJXeWpPU0hUSjV5SENLeHp5SzlTajRjU19HYjdBWFdBd3NRclkwWlZHOTVWV2RkdHl0d3V6bHZNcFgzbHh4dUd6djJ1b2FPRG4wYTd2MFB5TUMyREhMWHVCcmJWc0NJMldQYVR3WnJ1VTdBb0lSRFJmeXAxNEdlakZjdUhqX0FMdmZGTWI5Wi1hMkp0WE1JUVJUdEZoZFVOdXhpM25zc0ZFU3RlQ2Vlcm12NWJGTGVrejNuSmRMekRnelJBZUJhX1VOZzZMZjdpMzAwTkRZbkZSUm_SAewBQVVfeXFMTlR4dDB0U3hzUlBIdUtoQ1pmLUtGWnFhYzVCak5TeWxCX3BOQlJ3c1QzVzkxMnJNWDREX1ZUV1pYQTJyU2h1U1BaSjZWcXNMVnBCZTZDcVlMQ0gtZ0JmU2hZTTlxR3ZQak44VGVmUC0wazRxeWFnRU1fQXBrRURQZmFDd2MwbEh1WFJuQkdCRzFaU2tTU1BwVVJtYUt2bFVucXFXRHVza0NQT2NodVQ0Y3dDd2NlQ3F6YVJkU0ZRV2c3c2JjTDRQSEd1VGxsSU5IOUJPOWxYbFZXNi10RXN3Y0FjZUtpSkdFTWhEaVc?oc=5",
-"date": "2026-12-11"
-},
-{
 "title": "Rubio Rejects Timeline for Cuba Transition, Calling Instead for an 'Irreversible' Shift",
 "source": "Latin Times",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmIwSHRwSGh0TDJiWU5uMUtBNjNaa0tsSFRSUmpwRVMxdVpZZU1SNzhTM0hKYnMxTUVqVVZxbTlTX2VOZnpFVlQ2UFFWa2hOSHhwMExDcW1sRDJYUmMtcG5UZ282Z0dIblNKZHRkOUx4Vy1jRnJKem1OaG5DZXN5eERUblNBd1dLN081aVpJNGh2dTFyVm53bHB5M1JHTmMzR2s1RkRCbTVDbWM?oc=5",
 "date": "2026-12-10"
+},
+{
+"title": "El Salvador’s Bukele Takes His War on Gangs to Haiti, Where the Rules Are Different",
+"source": "globalpost.com",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjdJVW00NmZDbTBCMm9UNHFtRF9nZ2lIZzhNdWxSOFpqenBibWJrUl9vaENpU2x1S0MzTGNwajk4ZnJ4U0NreXNrUzI0MUZwaHZQeUxMdVd3bVg4eUJnUmNmb29iN3VESVI3dGM3d0E2Q0RVdlRPczl3NHdrX3JWd3N6bVV4Rkk4OE5HbnN4SVg2OHdZdjV3VTg0QlVSWmdlVDBCenVPUF9wTlE1TkxpejZqVUJVZ3c?oc=5",
+"date": "2026-12-09"
 }
 ],
 "JM": [
@@ -2895,6 +2895,12 @@
 "date": "2026-12-24"
 },
 {
+"title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman",
+"source": "Gulf News",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGc4TUFWaDBnOU1PS3FKWUZ4OE1ZZm5SdGZUMDg5RjNPMExObmhSWkhxOUViT2l1bENra0VueV9lZlg4bWp4Rk5JUk1DT2FsSzIzei1WX0JxNDNVTGVEVGYwb1ZDNUJvejJOWGZtQ0w4SlpVaFRqMnVYWmQ0aEtIZFhGSkh2TUw3VlhYZ0g4M3JuRWdLLXZzQ0F0dkhHNUl1V1ZnUUpIZ084b1lBSGZBSm82R2xBZzFwR3k2TGgxdER3N0pfTlZqQWFkRdIB4AFBVV95cUxPWVd5Yjh2WjBWbFpvaDMtcURDWXpvNjBZcFg1dU9ESmZwWDNoVkNfVXlZYmt6ZXFIVzJBZTY3bm5XOVpBeG9rZUhycWdUbUtCRFZFZ25CNUg5bDNYNUNSdF9tajNfVy1LZnYwbjh5VzJGT2dhaVRMbVBVREFqMUktYWJQMU9GM0hsSzZnYlAyN2JkWG10S29KaURPcVNNaFBUSmYwYkppd1hxUzZkTHNGQmdZS3d0YlZCNmlBNU9WYy11endtbUJHVTlhSV9rcU40ZU5wU3ZKWjVabUQzc1g5TQ?oc=5",
+"date": "2026-12-24"
+},
+{
 "title": "Two Indian seafarers missing after oil tanker hit by projectile off Oman; 3 injured",
 "source": "The Economic Times",
 "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR0pfZS13UnBhTVpRSjR6QnhpQkRvUzZXb2NaN3R4U2FwbVUwdWtJRjREWjNxcDRIcWVSMDlvVnBtbVQ4REpwSVBwdjcwOFBoSmNiZjFjUVlxako4VF8tWnNqWE5sUFEtRGpWVUVFcUtRVEdfVmhMcnNCSmdzdHdRWFF4LXozZDlaVURPR1VrQy1JY1dnNjRNbjAzdHpPY21mQ3ItSHhhZ2JjWllRbmFDQ0N2bVVGS1FGSWhaaHNJYWpzTFNaMTExYWdYb0FxcF9YaGxjbFhxRFdPZ0g5eHFoRjNyUUxoZjdHUDhV0gHwAUFVX3lxTE5lcVdhRzMtcEVhYkZhZ05sVUkxTFEtc2F6UzBwaEp5TGRsVFM5MHRsYzFhQWNlY1NUemxYV1VRenRMcnJiM1U1OWQ2bXpUTS1DMEZRYmNCYXpCdmZ2TGV6V2J3cUd3ZVk4ak9PZmJ4X3ZRc2libnN3Sm4yYWpRTEJKdHdPR2FEV05tWF8yOUJ2UnRjWnNIcTdMN0d0ZHBfek4tNzlYV2d4VnZGTldzbW1yVzR1cmVIcGp1WVlNeWNMR2Y4cmxCa1hQSUliRW9aYU9VWUZHaENDcEhIa3hUMW5RSVkyNlh0cHdOZ2RPcTFTTw?oc=5",
@@ -2905,12 +2911,6 @@
 "source": "Rediff.com",
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ3dyV0RiaUY1TFpNQzNsN1hueElENmdPQTJrZTJUdWhCT1Q3MWJNOVZpcFAtUmo3LWFpdkEyOFlIYTYyM185aE5PN2hMQ2ctT2VuWFRjSURrMTcwaGpWUDlpclQ5Y2RVYW4xUlE1WWkzV0daaDhVWHBPQ1lZWnhURXNTdURZYnFRNHl3b21TR1ZFZEhmU3VaRmN2TGprV1JvMXZtdERVaUcxLWUzVG9NbFJn0gG0AUFVX3lxTE9fOFV6dkZMR2Jkc1hfMjFFNXhOMjRldmdfNjhiSUJocjktdVNGTko5SW90dFlFRndJVEpQeW9PZzVLUW9ZNHpwNWo4VHFSRUg4VGtCUTNPTkZ6N3NxLXBoSVhOLXJZLTN4WksyVWZPQlF6SENuRzhwamF6RTZTWElSRTBxdHhSeXZycGVkTkZHZi01alp4eVVDU1V5dkhDemtEWFY3UUdUX3diN0ZNVjZUczgxUA?oc=5",
 "date": "2026-12-24"
-},
-{
-"title": "Two Indian crew missing, three injured after projectile strikes oil tanker off Oman",
-"source": "Gulf News",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGc4TUFWaDBnOU1PS3FKWUZ4OE1ZZm5SdGZUMDg5RjNPMExObmhSWkhxOUViT2l1bENra0VueV9lZlg4bWp4Rk5JUk1DT2FsSzIzei1WX0JxNDNVTGVEVGYwb1ZDNUJvejJOWGZtQ0w4SlpVaFRqMnVYWmQ0aEtIZFhGSkh2TUw3VlhYZ0g4M3JuRWdLLXZzQ0F0dkhHNUl1V1ZnUUpIZ084b1lBSGZBSm82R2xBZzFwR3k2TGgxdER3N0pfTlZqQWFkRdIB4AFBVV95cUxPWVd5Yjh2WjBWbFpvaDMtcURDWXpvNjBZcFg1dU9ESmZwWDNoVkNfVXlZYmt6ZXFIVzJBZTY3bm5XOVpBeG9rZUhycWdUbUtCRFZFZ25CNUg5bDNYNUNSdF9tajNfVy1LZnYwbjh5VzJGT2dhaVRMbVBVREFqMUktYWJQMU9GM0hsSzZnYlAyN2JkWG10S29KaURPcVNNaFBUSmYwYkppd1hxUzZkTHNGQmdZS3d0YlZCNmlBNU9WYy11endtbUJHVTlhSV9rcU40ZU5wU3ZKWjVabUQzc1g5TQ?oc=5",
-"date": "2026-12-24"
 }
 ],
 "PA": [
@@ -2919,12 +2919,6 @@
 "source": "EnergyNow.com",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHJhNkczemRiaXU4aXJXQlZ5aVVOOG9jNl9scW9SbkQ5aXVuaFloVmc5ZkRtNG5Ib3Zmalc5VmlTUlFVS1NjWkdyby1Gemg4U2VfX1VDcm9jeG9pZkpndzNmQmRVQXdRWTBKY29KZWtpQjlfSk5wcWMxcE9tYXlkbnlrNzJLZERBRTNEcmIweDl6YXJJZTdHMV8tMTZ3ZmRkclpvLTJlbw?oc=5",
 "date": "2026-12-24"
-},
-{
-"title": "Oil prices jump more than 3% on escalating Middle East attacks",
-"source": "CNBC",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xVGp5SDJYd1hmUG5WeHdmdGx1bS1SbTN5cFRJMEtIb196YWZYUFJHTzdfV1JaTENDODV3WDJjUkpYN1NjYWZlQ2xvZkptTExPNDlySGxEdVQ2YTlwWEZrdF84UnVBZmtoVlp4VzhKODg2ZWp5RnZLdNIBfkFVX3lxTE4yTmF1dmVvQkczakdfa1ZrbTBYU0tXOXR5MHNtTkxoUkNzeElBREhjamh2d2N1MWx5N3VjT3JYMDBjTExraEpJNnQzb25NUGhUZkhzbEJFSmY2ZDRGTFpYeHNOLXNVeXVQZ0dYR05PQ3FvUHhBeGZsNHMxYk5uZw?oc=5",
-"date": "2026-12-22"
 },
 {
 "title": "Oil tanker hit in Basra amid escalating Gulf maritime attacks",
@@ -2939,10 +2933,16 @@
 "date": "2026-12-21"
 },
 {
-"title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-"source": "Sacramento Bee",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoMG4tT2Vpc2o0MTRqeUkwNHRiZEE2dERHWW1vSFhPcEd2cDJmbThrV3RSUFVweGMtR1lUS2ZtSG9nQng1UXdERnRtS2NTbGNOZTJaS2g2RzVDSUtEeUNGN2FIN1FMbmxPSXZRYkFZeFVxemZUNmk4?oc=5",
-"date": "2026-12-19"
+"title": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
+"source": "Rock Hill Herald",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BNXE0SEtqaDA2Q1JaUVNXNzNOM0tXVGFoMU4tY0thMmoxdmZXWmpjSzZFSXR1dG9MUDk4VndMTkt5ZnV4eFNHMEdVYzlialY0c0pkSUtuczl5QWlwSHM2aUFJSkNVYnZzSTFndnBacng4OS1xSl9HT3RYbWNxMEU?oc=5",
+"date": "2026-12-18"
+},
+{
+"title": "Three Black Sea ships struck by drones, Romania says",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+"date": "2026-12-18"
 }
 ],
 "PE": [
@@ -2959,15 +2959,15 @@
 "date": "2026-12-21"
 },
 {
-"title": "Peru sees hydrocarbons GDP rebound in 2027-28",
-"source": "BNamericas",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGN2OVAzS2d3YjZiUWtKWC11V2d4N2pSWEhybWVWRnM1aXd4SWFWV2FINS1YMDJHNER0LUxnd09ucFBXRF9MVndxTEx6MXNBU21sY2FQODhzaUV4SlVlZG9yYktHUkk1U0x4R1VRdV9DR0xYN0FXNWJ0S3NvZU9BcjI0b0JMQVU?oc=5",
-"date": "2026-12-21"
-},
-{
 "title": "Peru Secures $2 Billion Lifeline for Its Struggling State Oil Giant",
 "source": "Yahoo Finance",
 "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHVWb2hNYTViRWNvWTYzMmhHRVFpSDByRW9zbzAzOWt2TUphSWQ0NjlhWVVhRS11N29TajVmNjQ0TjlFdW5RWkR4V1U3VGVqWjJsa1JKYjV3LUFrR1cxdGhYRHRNVV8zb3ZicVVqZlJTbnh1NFE1d0I0WWRRX1hUZGtFaEQ0RDhGZUZmUG03MjNfZw?oc=5",
+"date": "2026-12-17"
+},
+{
+"title": "Peru seals $2 billion financing deal for oil producer Petroperu",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOUVMS3h2Y3ljSVdvbExZYVZPTWdGck9WeFd6aFlWdkZET0hFUHgybUxfVlRNMmJQRnN1TmlUSmlhZzBzMDJNSDdaeGtLUG5jcFpPak8zRVpEeThzY0VkS0o2X2Z4YjQyQVV5QloxTmR3c1Y2VVFLTEpsZFY5eEVqRHdGTVo1aG9JODlXREdvY2p5Ym4zSlZvNXdzcEtQaGhQeEJWVWduVl84Um9yVFQ2MGh2dkFuWjgxZUpGa3lidmtlY1NrQVZ1eXdjbmg?oc=5",
 "date": "2026-12-17"
 },
 {
@@ -3075,6 +3075,12 @@
 ],
 "TT": [
 {
+"title": "What’s the Status of International Oil Companies in Venezuela?",
+"source": "EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczJLZGFLbldnVWRFM0hpVS1qV3RGc0RMUDN1VXNtRGJVT05EYzA2Nm5JYkc5RUltSlc1Z09Xb0xxNTBjdDFWWWIwQ2xXWVpWUEYwSFNiS0ZZNEtuSEwwVUFQWWZwVkxXci1ma0E3RHlVMktoeVlmbWdHc2VKdWwwekM5R0ZTcFhMalVqeEdDdlNMTFhhNFE?oc=5",
+"date": "2026-12-25"
+},
+{
 "title": "Perenco Secures Buyer for Entire Gas Output from Trinidad’s Offshore Field",
 "source": "Offshore Engineer Magazine",
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa2gtS25jVlJqUXA1OW5ubmNwTkJmWHByTV9CVFktLVFYQTJPWWxNRGFGNjJDV3BNSlpxNnJDcEp0bnVyY3AwOFVyZnNTVTh2cWZtTkdOV1poYUI2Q1J2U09iTnpWOE5lR2FOdGs1UnItb1VBU0FONVhnc0lFRzRjNy1xYzFjMjNLQm90Mm02TUVNc0ZPLVRsS1BVcWk4T0NoM0Y4Q3V3dHdTVUlySFJhNzBR?oc=5",
@@ -3090,12 +3096,6 @@
 "title": "Venezuela Grants Shell Offshore Gas License in Plataforma Deltana",
 "source": "Egypt Oil & Gas",
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNldaOEQ4amx6YmRYYmlYakEyN2Y5bzEzVG9kZmlHeEhvX0FTQ3JNNlhuN0drV1RQT3IyMDMzZHA4V1Q4LXJ4WXJvZ1ZTaVlWRzZYSnhWWEJ4VXdJSE1lVHdKY1l3OC1WWnQtdWl3bW5ua3F5TGVDbEZfRnVna0dsUGhlSjVTSUhySGM5VVd4a1JMTW56YzVlWkRwaEs?oc=5",
-"date": "2026-12-23"
-},
-{
-"title": "Trinidad and Tobago Government Welcomes NGC and Perenco Gas Agreement",
-"source": "Caribbean Today",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlZWZUJrYzg5dzY1Qjl2QksxUExfdzVKWE9NUWFqeG9YOVFVVk9ZYkZadmI2cEItY0wyTnItekxrc0FmV2NtN0ZPUGdRRzRacHJPNDNDZmlkQzJEbWYwOTlLR0tkd2dRTS0zX3FNSW1YbFJfRTdWWUpfbGVGbGxFUTZ6NUhaZnh5dElnU2d1NTNYUHBaWUpveV9PaHNnXzhRQzB4X19ZZVdwNzJSZU1wemhvZ05vRXJwazdN?oc=5",
 "date": "2026-12-23"
 },
 {
@@ -3235,16 +3235,10 @@
 ],
 "BN": [
 {
-"title": "Pakistan proposes import of test crude oil cargo from Brunei",
-"source": "Howl.link",
-"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56YXhKUnJ3RUFVdmU0aU9GbWVDVDJSQ1hUU2Y0M0pvRlVxOE1LUkUwU3I2NnZNU3lhejZR?oc=5",
-"date": "2026-12-24"
-},
-{
-"title": "Pakistan Proposes Strategic Energy Partnership with Brunei, Eyes Crude Oil and LPG Imports",
-"source": "Energy Update",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWS1ZeUhiQzJFMDROYkowV0xXQV93UXZ5SWNWUDZiUVBlc3N2Slp6dUNIXzhJYi1pSER4c2t6NXh1XzY1NjhhXzVSWmhyNUwzRkJYenZWS2piZ2p6UURtcVZDZmczcmVzdy1WTXpLS3Y0d09zQzh1aEdqNGc3bWZjZzRTWXJac3czZURxd0tYdkJkaXlrYWpvZzZvZ0tsbThZTnlCMzRxanlPVTV5QXVlQWM0YlY1STNYZU1GMVVyMA?oc=5",
-"date": "2026-12-24"
+"title": "Latham Advises Hibiscus Petroleum Berhad on Strategic Investment and MYR 1.5 Billion Brunei Joint Venture",
+"source": "Latham & Watkins LLP",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmgwakZfalFYZnJXQkxCUFI3MzVlaHFFVUpqWEFqb2tfUGd0OUtMd3VGSU9OMTJzZ3gwQjRuNXA4UlBrREtFQ3dOam1GRW5oM2hjNHF6eERodlpoVlVmak5Yc0hjVHJtS2hlTHdncEZqQUFndmF4a3gyY0tfdTh6X19aMzhOa0ZzMW9OTDdlS2tFOThTNTVrOHNwaEtrZW92?oc=5",
+"date": "2026-12-23"
 },
 {
 "title": "Pine Nuts Oil Prices & Trade in Brunei — Market Overview 2026",
@@ -3263,9 +3257,21 @@
 "source": "Tridge",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iSkJvLVpxTGstb0dJRGFobDQ3WDdPbEtYVmlkR0RIeko3dHU3U3E2cndMMXozRklPMU1tOThOcUlkUEF4bkpBQ2lMdnBDLWVvdmpuSjRTT1dkOVVtYTcwTEgtQy0xQQ?oc=5",
 "date": "2026-12-19"
+},
+{
+"title": "Which economic sectors did Brunei develop to reduce its dependence on oil and gas?",
+"source": "Britannica",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTJaWE1YYjlmbDhnZ3pPY1NnQmhDVjFxSnZJTUZ0VmpmWWstS0xMWjBYQ2tqVGI2cERtVDRadExKcXFpZUlUZUN2MnJzNmhkRFAzcE5QYU5Nei1QMlBpcUNJbkY2aFlobDlFOEhNZVVON0ZSSGNXdWVsMElkMGEzcVZGc3dHdFdYdWpTdkUxWlVmNmdiRVdtbnV4NlgxTTlHRERmeFI5aDRVRmhwenFFX0U2NkY?oc=5",
+"date": "2026-12-14"
 }
 ],
 "CN": [
+{
+"title": "China’s oil imports from Gulf hit year high, with Saudi shipments up 59.5%",
+"source": "South China Morning Post",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE11RHI1OUtHTlQ5eHVfaVd4bmllRVh3bnVReXRrSHVMYnNELW1JVVZBRG5uM2lSUHhNcVVOYTI5RktfNVRQMEJFZ29vdUxCbzBDdzFYUnpRSHo3Q2k0T242WFBDWjFRUXB1a0xoX01YVUpuTmlQcEhKM2FTMmtkdWZDa3NmV0hJOEJ4TWJ5OTZGbENaOXhLa3VGY3o3dERkYUxZZUx4SVgyNVk5dHNuTE03WkpfQjTSAbcBQVVfeXFMTU5HRTlicjZWNkxCUmZOdG5yMG1jbURqOWlQcTdaMEFNeERmYXl4a0R1M3ZldEpQQlJocHZSeDc1SnRULUxFWkJTbHJYT3V2aTYzMDRuSWVWYkY3bmx5SHRQR1B3bDVQd3FFQTFLbXh0UTR5Sk04RzhPMUY4aV9IclVxWEdEOXAtbElDNmN0Smx1a0J5Q3ZPd3pYaGVoNFFQdlc1OUt1UHBkRW1oYk9jVnlrT3luZXRJ?oc=5",
+"date": "2026-12-21"
+},
 {
 "title": "US in early talks to send oil to China for refining, energy secretary says",
 "source": "Reuters",
@@ -3289,15 +3295,15 @@
 "source": "The Hill",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEdZTlFfaHI4SHFZcm5SRzdRbzFnbi1uM1c2MkdPWXVPZGlSMkZCa0N0Wk1nQTNKbXVXZ0ZQbG9LcDBuYWwtdnpmcEFraTV1N2RtS184OUROdUNwVnFiVVRucHhrQjBPZ2hFbTg5d2czRlR6eHpPSVNLYUtSSTdGYTU5c3Q2MjNQbGJSQVYxcWxHMVNGU2QxaVNjZklDNzjSAaQBQVVfeXFMTTliSldtWFJfUkpDZnhhTE8zNVBnUk9USWNCLWRfeWlHTDY1bWp5Wmt4TDMyVXpRYTRZM2h4XzAwR191UGJmLTF1X0JPYTVmTlpUM3E1dzF5VXdaaVBKdEw2MS1TZ29kZmt0OEJmVVprcjBSSHJUVUxPOXZUY1NXQ1QwV3Vxcjg1VDZlZ1hkWlRkMVVsOVFBbUFqZDRxaUtQNDAycHI?oc=5",
 "date": "2026-12-14"
-},
-{
-"title": "Trump says US working on deal to send oil to China",
-"source": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
-"date": "2026-12-14"
 }
 ],
 "HK": [
+{
+"title": "ENOC and China Aviation Oil Hong Kong sign framework deal to expand jet fuel partnership across Asia-Pacific",
+"source": "Avi-Go",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dE9CcGtxWnNLVW0xYnB5WmhKN2w1X0ZWeGVNYVByY2tOQ2JVa1htSG5IUnVZcTBDbTgyTGFNQnV3U1doYWVlR09NcWZrOU0yT1ZIa3ZBSW9aWnVTeHpRM09KeHRSVnFDakRTaHhwZ3BMZm8?oc=5",
+"date": "2026-12-26"
+},
 {
 "title": "ENOC Group and China Aviation Oil Hong Kong to expand strategic aviation fuel collaboration across Asia-Pacific",
 "source": "Zawya",
@@ -3321,21 +3327,9 @@
 "source": "International Business Times",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56eWhNSVBuM244VDB4aV9RZTVBTlBuRkRKMnNQa19SV2ZCS2lUR2R2V3BkME5rd2NDVEU4X1JiNTQ1RlZUVDV5eDc1VGJXRWJfZm5vVXRPVDVCbnNjR0F4T0MtaUxLX3JwelhpM052dw?oc=5",
 "date": "2026-12-21"
-},
-{
-"title": "Organic Olive Oil Prices & Trade in Hong Kong — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLWDgxaWVqN0NIc0hKWWtXSkc0TDhHSGZscEhZUVU0Q2hLek9pV2RIMl92Uzd1b3B4clZ3SVVLZEJVX29oaGlpVHpwMHd6ZzJEdHN5elNFQzRaZkF5UVdWZGI0WHBVbHJLZExV?oc=5",
-"date": "2026-12-19"
 }
 ],
 "ID": [
-{
-"title": "Indonesia approves palm-oil levy waiver within EU quotas",
-"source": "MLex",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBON2wzcEY0Q2dnXzB0R1BaeUZBdFFBVmJ6M2dwRDNGS1k2a003NkgxZGhHS1kwT21HaWtDdENBWFhCb3VEVTFtZGRFcUZobzRrVmtIOEhPc2JWUdIBWkFVX3lxTFBON2wzcEY0Q2dnXzB0R1BaeUZBdFFBVmJ6M2dwRDNGS1k2a003NkgxZGhHS1kwT21HaWtDdENBWFhCb3VEVTFtZGRFcUZobzRrVmtIOEhPc2JWUQ?oc=5",
-"date": "2026-12-25"
-},
 {
 "title": "Forest Fraud: Behind Indonesia’s Palm Oil Promise",
 "source": "Lighthouse Reports",
@@ -3353,6 +3347,12 @@
 "source": "orfonline.org",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnd4TURPMmM5NUZvZnNNRVAtSVRzTEpmNjRVVmNzek9KcjBlYWNRRkw2LXN1Yk5hNUVqZjJldC1GWkNUVy15RFV5RC1zMVlhMVYxVllmOFB3TlExclotZGt6Tlk2RHpaTHo2Zk9yc0gtX1RjQWUtdF8wenpRTVQ3UzMySE5NdE5qdHlzZ3J1eVI2V1lBcF96SVVsdVU3OU8yYlo4RUJ5cVJEUnhURVMzMDl6OUs2dw?oc=5",
 "date": "2026-12-19"
+},
+{
+"title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
+"source": "Mongabay",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
+"date": "2026-12-16"
 },
 {
 "title": "Policy Brief: Sustainable Palm Oil Plantation",
@@ -3395,16 +3395,10 @@
 ],
 "JP": [
 {
-"title": "Japan Oil Refiners Expect to Secure Enough Supply to Replace Middle East Crude for Summer",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVB2OHE4UVRvZHZSTVFOOVFubk5nRUt0eXFla0Zfbmg2OUppZ3lCSk1KcThDcU5kT19DdFliNXh6a1h0UnhHV0RBT0ZvM2J4cnNSMmd1cDdrQ2puTnQzUWhyYk82Y1JUbXNQWUtKbUhLVFhTU2k2WGxoczZYeFJPU1FrUHRrVFdkU2o0QVk5alRFOFJPYjVxZUt1em5PZlRVY2lNcmoyU0dkX1EwM0gzbTZ3SWJIRUFiMFNFRg?oc=5",
+"title": "Japan's oil stockpiling deals are a building block for Asia energy security",
+"source": "Nikkei Asia",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWURlckdROGUzR19rSmNLbDFJekdDMjMtWFYyZjA0T3U4NG91c21tckxCV0ZtS1JvbkFDVEhHa29vOWVrd2wzMEZmenU2cFAtbEIzVDRjRlFoNWpzd2JqaTZJUjQ2bk5sZFNKdmlES2k4QjhFdnlRTU1xT0VhTGI1WWhDQ0x5X1Z3SWdGSF9GSFh6a2JSM2dLTUtzU3hFNlNBTnRkWWZrNXNVMDg?oc=5",
 "date": "2026-12-24"
-},
-{
-"title": "Trump Warns Iran on Hormuz Tolls as Energy Crunch Prompts Japan to Release More Oil",
-"source": "EnergyNow.com",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRjVXTTBQYkI3cU9lcjZDSW9mWFBNZDRfSy0ySzNHdlhQa0JjaGRGOU9iekhlYmNHaVVLMXI3SDhlVkU4WXdraDg1cGwzY2NiaHB1UXRZbGFHa3NiTWRjOWIxc3ZkZ1hMMV9ZY2MxTEpKTEZaM1NRRGwxRFdZZm05dFZPSWp1TWMzUjFhbWhxYUZxbmlfajdZclloVFgwZTM5TlBWM1ZRUmRKZUhTNXNSNEh0OGk?oc=5",
-"date": "2026-12-23"
 },
 {
 "title": "Asia's oil reserves: Japan counts days, Korea barrels, China only has estimates",
@@ -3417,6 +3411,12 @@
 "source": "Crude Oil Prices Today | OilPrice.com",
 "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjhIWFBkVXRDZzl3clZkUGI0SExQWmNGOXIyQWRNbDd1MHBTZ3BmdFQxV2FhTGh0X2tOdEtlM1E4XzVhY1ZVLVVLVGNpNk82TjNjVUVJMzk0QV93cWNkaHZ6VDdlZTFjTHgzbTJobkxxT1k4a3ZJaktJd1BiS3VRRF80VkVEdWU1VlhfTFlldkhZUENub0dkTE85UkZUSnBjU0VGazZvNm9wVzhTNWfSAbMBQVVfeXFMTkcwQVM3WnlpSUV5R1c0NGszTThMb0JTNElsd0hPcDRLSmFKenE2eTRCRFFGQXJlbHF4YThhYkFLOXdRaFRpZ3ZDZUVpZDZZLW02ZzZCemhGSXlUejJtcVdhakZ3Skx4cFZPaFN3TDhSOGhlOWxyb2REVXQ1UmgtV2k0dzFhNnhybkMwTXV4ZmJ4azNLNVNEVlRNX29QM1dqUkg5WnlzY0E3M0JEa0I3QmU3VmM?oc=5",
 "date": "2026-12-16"
+},
+{
+"title": "Japan’s Unused Oil Tanks Could Boost Southeast Asia’s Energy Security",
+"source": "Bloomberg.com",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOW53d3BlT3VEVUtKQ1p0azZVNmtpSy1OaHVYQW9sYmVCeFBSZWNkZEprZkJUSlJINnZKLUJjek93MDctbVdnR0dZdE12cVhHR2hZaEdGQWh0MHhrRTJDUUE5d1ByVFBVb01iUWhsQmVTLWZfRjJzQ1RZbFMwRnk2OXB3R0E0U1ZGeWdnRnVQdC1lX0NsbnJfbGs4ZjJxSWFFNlBTeTNDUjdNMlZHNGJhUUZCTk54X1RDX280VA?oc=5",
+"date": "2026-12-14"
 },
 {
 "title": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
@@ -3465,15 +3465,15 @@
 "date": "2026-12-24"
 },
 {
-"title": "Almond Oil Prices & Trade in Myanmar [Burma] — Market Overview 2026",
-"source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Tc3o2Zm9Xd2YzWXd0eDRldV9fdVFrdFpLY0p3bXhNWWRPdnpHRlp5eVJGeGVzVXlhY3JlY1gyaU52V2Q0X0tUZFhFZy1fMkF0eGZOTHczQUdXYjM1dnFXbzZn?oc=5",
-"date": "2026-12-22"
+"title": "Myanmar - Resources, Power, Economy",
+"source": "Britannica",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9helZSUG9RMnNDdlF3aUJMTGlMV3NMQVN2QXpOWmlTVUJ3Nm8xdmNwVFZzc0c3QklvOFlJMl9nc296QWFhbHB6d01vVUQ4YUpaODF1OFg5cEdEVjJueEpRYXl0QVVfdjhaVEVZUQ?oc=5",
+"date": "2026-12-23"
 },
 {
-"title": "Peanut Butter Spread Prices & Trade in Myanmar [Burma] — Market Overview 2026",
+"title": "Rice Bran Oil Prices & Trade in Myanmar [Burma] — Market Overview 2026",
 "source": "Tridge",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvN2Z1RWNWWHdDU2w0WVNHUXdFOHFjem42VlBwamh0VFJUU1VhQktuSTJIdG5fcEFJM2NBVXo4VTl6NTlFN2xwVUh6eXdfWFp6dE1iVUJ6TXlxTGJJTk80SG45ZkZhTlBVUXVxVk5JOA?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lRW1KTjM3eTdHUjFlMTJPakJfRTVhejBVcnVnYWZOb2NIZFZRMUVITVl6YXM3OFRFMkxsUER2U0FNSWtTbFFkQXVUV19pekVkZGVzckFvYXROb0xra0JMY0ZsR0RPQQ?oc=5",
 "date": "2026-12-22"
 },
 {
@@ -3483,30 +3483,18 @@
 "date": "2026-12-19"
 },
 {
-"title": "A Day Will Come When You Can't Buy Oil Even If You Have the Money... Why These Figures—Japan 40%, Korea 10%—Are Dangerous [Deep Money Talk]",
-"source": "매일경제",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyVVZLcmFQSDBfMHhKN1ZsWU9GbGFmNko5RmQzRlZuOHZKTWtQUm1Pem9zcmVfLU40bWMxSi03LWtNdUYwRXNIVkVHNG1XQ2ptcGc?oc=5",
-"date": "2026-12-16"
+"title": "How we mapped the plunder of Southeast Asia’s protected forests and identified the commodities that replaced them",
+"source": "Lighthouse Reports",
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLVFzZkVXN0dRZHdRZ0dDb2xDZWd6OFFubm9RU0RzbWY1MW1RTVhKc3N5c1BiRWJ2eEFzX3owUzkydzhkNE55emFmbWJTLU5RbGV3TGNXNW1xQlJ5dDFUWGh4czNyTWZRem9BMUdQSDNHbUVjam40VzRKOUYwQVVDclhuUWI0emFiUFBWTUwzQzBZY3lPdHV1TG9kZ3lxTTBPcElwUGMycVh1dDBIRE1ka21hbDRVeGJhSUdNaHh5bHNkc1hBei1fNU1CVW5CemRDRUtiR0RvRWNOZEtOd1k3Y0RCLWRKdjRiVEZxZHBad2g?oc=5",
+"date": "2026-12-15"
 }
 ],
 "MY": [
-{
-"title": "Palm Oil Prices Fall in Malaysia, 23 Dec 2026",
-"source": "CMB News",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3BhRXVKWXl0Yk9hQ2RPSUo2TFY5SkxKcGdfMEV0Z1BnUHlyRDkxT1FtcU9xT2ZsMEJNLV9WcGJWVHZPT2FYUXdEWl9MY19GRTU2MVBjZ05CWk00OEwtdmJYTjI0VEtodzNhbWxPenlkXzR6VHJaVl9UQURjdXZhajhyUUttUFZCdUZiYUZlLVZXNVN1X3ZtdXlQTGltZDRXU1Z0Qzl0Q1BhSHNv?oc=5",
-"date": "2026-12-23"
-},
 {
 "title": "A 205-year-old palm oil giant is betting its plantation land on a more profitable venture: data centers",
 "source": "Fortune",
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHpnemhxc0NiTjdybXVxUVNvSUdHWHVsRVZ4ZTZ1cGoyTk5wVUVQSEx2TERFWW1SVEgzQ0JQRldwLXlJVlBtTDhUOUFpSzl1UnZWbVZhOWQ1LUlVZFp3X1BxWFh5WUotSFVPWWhsQmwwQ1VBSnF1ZXFfSXh4aGtDMGZxUm15QQ?oc=5",
 "date": "2026-12-22"
-},
-{
-"title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
-"source": "Bloomberg.com",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFdDMm1id18xTmVDdThQMy14S1FONExTVlVZXzNRQTdQUDliVU1zeW9GOWk5V0haVDZzWWgxSXVPWU00YVVkWHpUODA3eEZ4ek9hUTl1OGRKY1N0UHQ2MENJZTFNbkFiQXZfRHhrcnlNd2lsaEhOV2h1eWdWYzVUemtyXzQ2Z1h4UGdBc2JqU0JCSWJCRVp4dTJJbXZvdURnMmxuendsQWFHeWVFVlNYUUd3?oc=5",
-"date": "2026-12-21"
 },
 {
 "title": "Venezuelan oil tankers bound for China divert to Southeast Asia",
@@ -3519,6 +3507,18 @@
 "source": "Yahoo Finance",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa1B2V19qclhRRGVJcVhCMnloXzJfVVo4S3BpMlhQbkxIV2FFdnpaZVo3UnhWNGVCZmtadXRCM2pDUU8wN2d1UTNGZnN4Y2JPenJQR3R3TUpfMzFVVy12dEJhajI1NldDdHNwVGNCQjdGRUN0Z2pFcHoyTFUwRzZPOGw3aHpHTTdNdUpPMWFQUm4?oc=5",
 "date": "2026-12-18"
+},
+{
+"title": "Malaysia's October oil product output up 18% on year",
+"source": "Quantum Commodity Intelligence",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbHVxdFgxRkRYOFp5aHpMTTVnWExTckVxNUladC05czYtWFBRQWw5OFJLWmZUMlZmRFdfbnFRLXhNZTZUaFdLQWlWSjFJNzhwNVpON2ZkdlR4ZjJ3MndFOENTcHZpT2pFb2MwVnhWS2lMZVF0SWlYN3ZwYVJpeTVKOVNjaDY1bTNEb2pPaFgxNFBOXzhnZUt1dE5B?oc=5",
+"date": "2026-12-14"
+},
+{
+"title": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
+"source": "South China Morning Post",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzdpbC13cUo5S1FQNjlLdGg4N0EyeWZ5SGhreHVQWGFFX0dSNHFTOVIxc0M0T1hTWG92SW1GMzljSVhmZW5PTDRzdmZKSGF5QTVEVzRYM2JxSG9SeEV2NHpDdjI2ZGx0OGEwQTF4dkZlUjg5ZkhSTTFDWDVMQWVPMDVuTVJCU2IxS1BUMy1XQjBoc0tVM0w4S3JNV1ZrOG9acjk3bmhvV19TVDdhQjVmVjVRd25JWkFWSTd4V0JiUWpEcnd0d2Rr0gHHAUFVX3lxTE1PS1Nfb0VQXzFMdW1hU0RYMmhlV3BSVGJoYnJHbTBkTFlpUzczSkVncDNXWnh1cDVHTk85OTJzaUV6UF94TnYwMnozdndVZ3dFMjlrZWs2OGg5Y3FHcTFsaldWVGh5bFhRMGtaMkxjX0dKdFdrcTdTUFBieC1qampQY1JxZV9ac2dOYmE1RUlWUFVRMFZEbW1Cb2tQcjBCeWlaSl9ZcEpZNjJob1A4Z3ViQ2tTWWhxUU9rYTQ0em5fRndpRzBYOE0?oc=5",
+"date": "2026-12-12"
 }
 ],
 "NP": [
@@ -3657,22 +3657,22 @@
 "date": "2026-12-24"
 },
 {
-"title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
-"source": "Reuters",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
-"date": "2026-12-23"
-},
-{
 "title": "Singapore Fuel Oil 180 cst (Platts) 6.35 Dubai (Platts) Crack Spread BALMO Futures (Feb 27 D04)",
 "source": "TradingView",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZTVFZNXVUN0hnVzFxRHJoWUFFeC1rQVJnM0tyam1DcnhadEdZUG1YRHRXdVJJNG4xazdUX3FtYW9GWDMybU0za28yV05VUFZleW5ZX1JHcm1hLTlOcWwzUVVmdDhMVmpzUHJGa21MTUVfd3ZBelRB?oc=5",
 "date": "2026-12-23"
 },
 {
-"title": "Singapore oil products stocks fall slightly, levels still near six-month high",
-"source": "TradingView",
-"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3FEOVVGWHk5ZExHRmpHbjVVQ0xWTlFMUnJRTUlfTEZlWVMxQ0FIMGlIMktBVEZERVk4Z2pxdndXX3pLRWdHdGQyNWJxR2RJS3ZQSzVOcUx5aDhnWVpQM1FoSDh3MEZNY3NhYVBfRnVCQXBzUGZmVkxnSjJ3cEhub3dERWlUNzNEY3R2WC02dURoVHdLY2hOVUhZTnJSYWNScFhIY0NLZ0dkaDJCbG5GTWt0SGxXZlQzUWRLZzR0M3VNQTdDcnFOMmZwZEI1b1VDSER6SDlRak1HcGFHYVR3?oc=5",
-"date": "2026-12-17"
+"title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
+"date": "2026-12-23"
+},
+{
+"title": "Oil prices fall after Trump says no immediate plan on Iran",
+"source": "WTVB",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGYwamUwdjNFNWhQVTdjal9WTFlQWElTV05yUEdVOGN5amQ2Vm5oNlQ5bUxadnVjOVZJcDdLbE90YldiOU1KZGNIN0N6OVdVVUQ5MWNzT2Z2MXl6NldwcXFmc3FtRFlKZ2JiSUNnMVd6eXFGVlAxeE9UTURucWVaSE1Zbzh5NHJ4b1owRVduN09sX2MwekM0?oc=5",
+"date": "2026-12-23"
 },
 {
 "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -3682,6 +3682,12 @@
 }
 ],
 "TH": [
+{
+"title": "Invesco DB Oil Fund Shs Thailand Depositary Receipts Repr 1 Sh Earnings and Revenue – SET:DBO80",
+"source": "TradingView",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UMnlCaFdCeEZhMDRmWXlRYVRhQmM0cnhPQlBXcmxUUE0xckExZkVDMEFEVXRlVFo0OE5EX1ZETE92Sm9DX0E3WHliX0QxNjJJZE9KTWw1UEZVOFgyY1JYbEFsdU5hc1JSLUhvbXpWWXFfMTBU?oc=5",
+"date": "2026-12-24"
+},
 {
 "title": "Valeura Brings Three New Oil Wells Online Offshore Thailand",
 "source": "Offshore Engineer Magazine",
@@ -3701,16 +3707,10 @@
 "date": "2026-12-01"
 },
 {
-"title": "At least 9 injured by large explosion and fire at major oil facility in Bangkok",
-"source": "AP News",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVzFENGpGWEdCaDJ4ZjBybVNUQTRvaEgxeVJycDhqdHMtOUlHMGF4Q0lIVVJILU83d0IyeFdxQ3Jza2xzd0ZoZV8zR2IwdXpQNTU4M0pBUGFBSHhsQWN3OGFtWWdyRV9JS250NGdrSTBPaDhSQ0VOdWRRdFh5UlJZZjVLRXNsUWpJYm5wbkJmZDdSLUtLY3dTNF84bHRpYUgw?oc=5",
-"date": "2026-11-27"
-},
-{
-"title": "Nine injured in explosion at oil facility in Thailand’s Bangkok",
-"source": "Al Jazeera",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWNWUWFfMnZSdENxR0VlSFJrYW4tSmkwSzE4ampGZlNwUkxBdEYwcXZha0dKbzJmRFEyT0hnUFFCbGVWWldGMHd3d3ZGejl1UklVYWhxRExSZGhGNEtPZWQtaFVwa19OcHRfQjFHalBmaHQ0dEE1YTdka2hpOWJ6V3pNdUowdGc2R3Bsbmd2eUxYd3MycUZESVd6b9IBoAFBVV95cUxPVWVRdXdlLVZtNTRUZnp0XzlBaS0yb1lHSFBZV01BbXNCajBVVmxqdEJqX3hEc3JicFdWcFZpWk5aODlnNE9RdjNWcGVvSjFINlZXXzBKZ3NrclpkVEZMNG1UakFmd3U3SFIxQUE5OER4MTdjTC1YSEJCOE5yamhodFJmX1I2aEU5TFE4WmtxZ3c1cTdGSWJQM3VqNTN6YXds?oc=5",
-"date": "2026-11-26"
+"title": "Bangchak to shut Bangkok refinery until January 8 after fire",
+"source": "Reuters",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUdjMnlGZGhZbWdvTmE2Q1JLd0hpaU96WW04ZGRITkxBeWsycjFrd0l4UVZMUDAxMGMxc0ZXWm04UnlMVGdxdDd2dVBXMGFubGlFRVpQbUZvWHJXVTYtbWR2TnF1REl0bHdOUU1tblRlNGZ1Q2hlbllfN190QXlveF9nRmx4bzZocGxVajJXMlVYbWtDYU1fUUw2UG82dXpQQVdqMUxYYmNvWG5GTGc?oc=5",
+"date": "2026-11-30"
 }
 ],
 "TW": [
